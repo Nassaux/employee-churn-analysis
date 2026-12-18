@@ -60,7 +60,8 @@ def build(local: bool = False):
     else:
         tag = PLOTLY_CDN
     html = (TEMPLATE.replace("__PLOTLY__", tag).replace("__DATA__", json.dumps(data, separators=(",", ":")))
-            .replace("__META__", json.dumps(meta)).replace("__TABLES__", json.dumps(tables, separators=(",", ":"))))
+            .replace("__META__", json.dumps(meta)).replace("__TABLES__", json.dumps(tables, separators=(",", ":")))
+            .replace("__LASTLABEL__", pd.Period(last_month, "M").strftime("%b %Y")).replace("__UPDATED__", meta["updated"]))
     C.DOCS.mkdir(exist_ok=True)
     out = C.DOCS / ("index.local.html" if local else "index.html")
     out.write_text(html, encoding="utf-8")
@@ -116,9 +117,18 @@ __PLOTLY__
   .sev { display:inline-block; padding:1px 7px; font-size:11px; font-weight:600; color:#fff; }
   .sev.critical { background:#a4262c; } .sev.warning { background:var(--orange); } .sev.info { background:var(--blue); }
   .ok { color:#2e7d4f; font-weight:600; } .ko { color:#a4262c; font-weight:600; }
+
+  .sig { max-width:1500px; min-width:1180px; margin:0 auto; padding:14px 14px 0; }
+  .sig .bar { display:flex; align-items:center; justify-content:space-between; background:var(--navy); color:#fff; padding:9px 16px; }
+  .sig .who { font-size:15px; } .sig .who b { font-weight:700; letter-spacing:.2px; } .sig .who span { opacity:.8; margin-left:8px; }
+  .sig .badge { font-size:12px; background:rgba(255,255,255,.14); padding:4px 10px; border-radius:12px; }
+  .sig .badge .live { display:inline-block; width:8px; height:8px; border-radius:50%; background:#4cd087; margin-right:6px; }
+  .foot { max-width:1500px; min-width:1180px; margin:0 auto; padding:0 14px 16px; font-size:11.5px; color:var(--navy); display:flex; justify-content:space-between; }
+  .foot a { color:var(--navy); }
 </style>
 </head>
 <body>
+<header class="sig"><div class="bar"><div class="who"><b>Employee Turnover Monitor</b><span>Antoine Nassaux · Business Analyst</span></div><div class="badge"><span class="live"></span>Live · data through __LASTLABEL__ · refreshed monthly</div></div></header>
 <div class="canvas">
   <aside class="panel side">
     <h1 id="pageTitle">Turnover Overview</h1>
@@ -151,7 +161,7 @@ __PLOTLY__
         <div class="panel chart wide"><h3>Monthly Turnover Rate by Exit Type</h3><div id="o_monthly" class="plot"></div></div>
         <div class="panel chart"><h3>Exits by Type (selected period)</h3><div id="o_donut" class="plot"></div></div>
         <div class="panel chart"><h3>Voluntary Turnover by Department (selected period)</h3><div id="o_dept" class="plot"></div></div>
-        <div class="panel chart wide"><h3>Headcount and Monthly Hires vs Departures</h3><div id="o_flow" class="plot"></div></div>
+        <div class="panel chart wide"><h3>Headcount and Monthly Hires vs Departures <span style="font-size:11px;color:#605e5c">· the 2025 baseline file records no hires after June 2025</span></h3><div id="o_flow" class="plot"></div></div>
       </div>
     </section>
 
@@ -182,6 +192,8 @@ __PLOTLY__
     </section>
   </main>
 </div>
+<footer class="foot"><div>Synthetic HR data · pipeline: monthly HR export → data checks → warehouse → KPIs, model check, alerts → this page · built __UPDATED__</div><div><a href="https://github.com/Nassaux/employee-churn-analysis">Code on GitHub</a> · <a href="https://github.com/Nassaux">More projects</a> · <a href="https://www.linkedin.com/in/nassaux">LinkedIn</a></div></footer>
+
 
 <script>
 const D = __DATA__, M = __META__, T = __TABLES__;
@@ -316,8 +328,8 @@ function renderOverview(idx, pm) {
   const hcLine = MONTHS.map(m => flows(idx, m.end, m.end + 1).hc);
   plot("o_flow", [
     { type:"bar", name:"Hires", x, y:fl.map(f => f.hires), marker:{color:C.blue}, yaxis:"y" },
-    { type:"bar", name:"Departures", x, y:fl.map(f => f.exits), marker:{color:C.orange}, yaxis:"y" },
-    { type:"scatter", mode:"lines+markers", name:"Headcount (month end)", x, y:hcLine, line:{color:C.navy, width:3}, marker:{size:5}, yaxis:"y2" }],
+    { type:"bar", name:"Departures", x, y:fl.map(f => f.exits), marker:{color:C.navy}, yaxis:"y" },
+    { type:"scatter", mode:"lines+markers", name:"Headcount (month end)", x, y:hcLine, line:{color:C.ink2, width:3}, marker:{size:5}, yaxis:"y2" }],
     { barmode:"group", showlegend:true, legend:{orientation:"h", y:1.15, x:0, font:{size:11}},
       xaxis:{ showgrid:false, type:"category" },
       yaxis:Object.assign({ title:title("Hires / departures per month") }, GRID),
