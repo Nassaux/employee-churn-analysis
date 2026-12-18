@@ -36,30 +36,16 @@ The client's data can't be published, so this repo uses a **synthetic 15,000-row
 *Transparency note: the patterns in the data come from the generator. The notebook treats the file as if received from a client and recovers them from the data alone.*
 
 ## Key findings
-
-**1. About 20% of staff left in 2025, and Q4 was the worst quarter:** 7.3% turnover vs 4.6% on average in Q1–Q3.
-
-![Quarterly turnover](images/01_quarterly_turnover.png)
-
-**2. 69% of exits were voluntary, and job satisfaction is the dominant driver.** Voluntary turnover falls from 42% for scores of 2 or less to 3% above 4.
+- **About 20% of staff left in 2025, and Q4 was the worst quarter:** 7.3% turnover vs 4.6% on average in Q1–Q3.
+- **69% of exits were voluntary, and job satisfaction is the dominant driver** (chart below).
+- **Where it concentrates:** Sales and Customer Success, especially at entry level.
+- **Good performers are leaving:** strong performers (3.9+) stuck more than 3 years in the same role leave at 20% vs 13%.
+- **Q4 by state (the brief's deliverable):** Texas and California led Q4, 40–45% above what their department mix predicts.
+- **Managers:** after correcting for testing 775 managers at once, 4 stand out, with 55% voluntary turnover and team satisfaction around 2.0.
 
 ![Turnover by satisfaction](images/02_turnover_by_satisfaction.png)
 
-**3. Where it concentrates:** Sales and Customer Success, especially at entry level.
-
-![Department × salary band](images/04_department_salary_heatmap.png)
-
-**4. Good performers are leaving.** Strong performers (3.9+) stuck more than 3 years in the same role leave at 20% vs 13%.
-
-![Career stagnation](images/07_career_stagnation.png)
-
-**5. Q4 by state (the brief's deliverable):** Texas and California led Q4, 40–45% above what their department mix predicts.
-
-![Q4 by state](images/05_q4_turnover_by_state.png)
-
-**6. Managers:** after correcting for testing 775 managers at once, 4 stand out, with 55% voluntary turnover and team satisfaction around 2.0.
-
-![Managers](images/08_manager_turnover.png)
+Every chart behind these findings is in the [notebook](Q4_Employee_Turnover_Analysis.ipynb) and the [chart gallery](images/).
 
 ## Modelling: decision tree vs random forest
 Same workflow as my [Salifort Motors capstone](https://github.com/Nassaux/Employee-Churn-Prediction): scikit-learn pipelines (`ColumnTransformer`, `OneHotEncoder`, imputation), a stratified 80/20 split, logistic regression as baseline, then a decision tree and a random forest tuned with `GridSearchCV`, and an `evaluate_model()` function to score each model on training and test data. The notebook explains in plain words how each model works and how to read each metric.
@@ -68,17 +54,13 @@ The decision tree's first splits are all satisfaction, then time in role and ten
 
 ![Decision tree](images/09_decision_tree.png)
 
-Feature importances agree across methods: satisfaction is far ahead of everything else.
-
-![Feature importance](images/10_feature_importance.png)
-
 | Model | Train ROC-AUC | Test ROC-AUC | Test PR-AUC | Test recall |
 |---|---|---|---|---|
 | Logistic regression | 0.76 | **0.75** | 0.33 | 0.68 |
 | Decision tree (tuned) | 0.74 | 0.71 | 0.27 | 0.75 |
 | Random forest (tuned) | 0.82 | 0.74 | **0.35** | 0.64 |
 
-![Model comparison](images/11_model_comparison.png)
+Feature importances agree across all three models: satisfaction is far ahead of everything else ([feature importance](images/10_feature_importance.png), [ROC curves and confusion matrices](images/11_model_comparison.png)).
 
 **Model choice.** The selection rule was set before looking at results: the best test PR-AUC among models whose train–test gap is under 0.05. The random forest still overfits slightly (0.82 vs 0.74), so **logistic regression** is selected: same accuracy on unseen data, easier to explain. Scores of ~0.75 are realistic for HR data. Salifort's 0.98 reflects an unusually easy dataset.
 
@@ -124,13 +106,9 @@ flowchart LR
 - **Every quarter end:** rolling 12-month voluntary turnover still above the 14% target.
 - **Model:** ROC-AUC held at 0.72–0.73 each quarter; the top 20% of scores caught 46–51% of leavers.
 
-![Dashboard: turnover overview](images/dashboard_overview.png)
+[![Dashboard: turnover overview](images/dashboard_overview.png)](https://nassaux.github.io/employee-churn-analysis/)
 
-The dashboard follows the same design as my [SDR KPI Dashboard](https://github.com/Nassaux/SDR-KPI-Dashboard): four pages, with filters by department, state, salary band, work arrangement and period.
-
-| Departments & States | Risk Model | Data Health & Alerts |
-|---|---|---|
-| ![](images/dashboard_departments_states.png) | ![](images/dashboard_risk_model.png) | ![](images/dashboard_data_health.png) |
+**[Open the live dashboard →](https://nassaux.github.io/employee-churn-analysis/)** Same design as my [SDR KPI Dashboard](https://github.com/Nassaux/SDR-KPI-Dashboard): four pages (Turnover Overview, Departments & States, Risk Model, Data Health & Alerts), with filters by department, state, salary band, work arrangement and period.
 
 **Run it yourself:**
 ```bash
