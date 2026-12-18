@@ -21,7 +21,7 @@ From a job posting:
 The brief mentions "sales data", but the data is an HR file, so I treated it as **Q4 2025 turnover, state by state, to guide hiring**, set against the full year.
 
 ## The data
-The posting came with a 150-row fictitious sample ([`data/original_sample_150_rows.csv`](data/original_sample_150_rows.csv)). To practise a full workflow at a realistic scale, I generated a **synthetic 15,000-row dataset with the same columns** ([`data/generate_data.py`](data/generate_data.py)). It contains deliberate problems to clean:
+The client's data can't be published, so this repo uses a **synthetic 15,000-row HR export with the same structure** ([`data/generate_data.py`](data/generate_data.py)). It contains deliberate problems to clean:
 
 | Issue | Found | Fix |
 |---|---|---|
@@ -129,7 +129,6 @@ python build_summary.py             # rebuild the executive summary PDF
 | `data/employee_turnover_data_15k.csv` | Synthetic raw export (with duplicates and errors) |
 | `data/employee_turnover_clean.csv` | Cleaned dataset (11,988 employees), ready for SQL or BI tools |
 | `data/generate_data.py` | Generator for the synthetic dataset |
-| `data/original_sample_150_rows.csv` | Sample from the original brief |
 | `sql/` | SQL queries, runner and results |
 | `outputs/active_employee_risk_scores.csv` | Risk score and tier for each current employee |
 | `images/` | Charts exported from the notebook and the summary |

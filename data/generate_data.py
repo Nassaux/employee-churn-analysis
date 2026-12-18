@@ -1,6 +1,6 @@
 """
-Generates a synthetic HR dataset (15,000 rows incl. duplicates) with the same schema as the
-150-row sample from the job brief. Everything here is fictitious.
+Generates a synthetic HR export (15,000 rows incl. duplicates) with the structure of the client's
+HR file, which can't be published. Everything here is fictitious.
 
 Design (so readers know what is built in):
 - ~12,000 unique employees, snapshot 31 Dec 2025; departures spread over 2025, with a Q4 peak.
