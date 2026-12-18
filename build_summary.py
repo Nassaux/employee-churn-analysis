@@ -47,7 +47,7 @@ ax.set_ylim(0, .088); ax.yaxis.set_major_formatter(mtick.PercentFormatter(1, dec
 ax.yaxis.set_major_locator(mtick.MultipleLocator(.02)); ax.grid(axis="y", color="#eeeeee"); ax.set_axisbelow(True)
 ax.legend(frameon=False, fontsize=7.5, ncol=3, loc="upper left", handlelength=1, columnspacing=.8)
 ax.set_title("Turnover peaked in Q4 (rate per quarter)")
-plt.tight_layout(); fig.savefig("charts/quarterly_turnover.png", dpi=220); plt.close()
+plt.tight_layout(); fig.savefig("images/summary_quarterly_turnover.png", dpi=220); plt.close()
 
 fig, ax = plt.subplots(figsize=(3.6, 2.5))
 ax.bar(sat_rate.index.astype(str), sat_rate.values, color=ORANGE, width=.62)
@@ -57,7 +57,7 @@ ax.set_ylim(0, .5); ax.yaxis.set_major_formatter(mtick.PercentFormatter(1, decim
 ax.grid(axis="y", color="#eeeeee"); ax.set_axisbelow(True)
 ax.set_xlabel("Job satisfaction score (1–5)", fontsize=8); ax.tick_params(axis="x", labelsize=8)
 ax.set_title("Voluntary turnover falls as satisfaction rises")
-plt.tight_layout(); fig.savefig("charts/turnover_by_satisfaction.png", dpi=220); plt.close()
+plt.tight_layout(); fig.savefig("images/summary_turnover_by_satisfaction.png", dpi=220); plt.close()
 
 # ---- PDF
 body = ParagraphStyle("b", fontName="Helvetica", fontSize=11, leading=13.6, textColor=colors.HexColor(INK))
@@ -87,7 +87,7 @@ kt.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#f3f6f
                         ("VALIGN", (0, 0), (-1, -1), "MIDDLE")]))
 s += [kt, Spacer(1, 5)]
 cw = W/2 - 2*mm
-ct = Table([[Image("charts/quarterly_turnover.png", cw, cw * 2.5/3.6), Image("charts/turnover_by_satisfaction.png", cw, cw * 2.5/3.6)]],
+ct = Table([[Image("images/summary_quarterly_turnover.png", cw, cw * 2.5/3.6), Image("images/summary_turnover_by_satisfaction.png", cw, cw * 2.5/3.6)]],
            colWidths=[W/2]*2)
 ct.setStyle(TableStyle([("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0)]))
 s.append(ct)
