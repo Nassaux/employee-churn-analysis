@@ -1,0 +1,20 @@
+month,severity,category,title,detail
+2026-01,info,Data quality,1 rows quarantined in 2026-01,1 × departure before hire
+2026-03,info,Data quality,2 rows quarantined in 2026-03,2 × departure before hire
+2026-03,warning,Turnover,12-month voluntary turnover above target: 14.5%,Rolling 12-month voluntary turnover is above the 14% target.
+2026-03,info,Model,Risk model check 2026-Q1: ROC-AUC 0.731,Top 20% of scores captured 50% of voluntary leavers. Model retrained with the quarter's outcomes.
+2026-04,warning,Data quality,8.2% duplicate rows in 2026-04,31 of 378 rows were exact duplicates (limit 5%).
+2026-04,info,Data quality,1 rows quarantined in 2026-04,1 × departure before hire
+2026-06,info,Data quality,1 rows quarantined in 2026-06,1 × departure before hire
+2026-06,warning,Turnover,12-month voluntary turnover above target: 14.3%,Rolling 12-month voluntary turnover is above the 14% target.
+2026-06,warning,Turnover,Voluntary exits spike in Customer Success: 3.6% this month,"55 voluntary exits, 2.4× the department's usual rate for this time of year (1.5%)."
+2026-06,warning,Satisfaction,Satisfaction down 0.87 in Customer Success,Average pulse score fell from 3.44 to 2.57. Low satisfaction is the strongest predictor of voluntary exits.
+2026-06,info,Model,Risk model check 2026-Q2: ROC-AUC 0.719,Top 20% of scores captured 46% of voluntary leavers. Model retrained with the quarter's outcomes.
+2026-07,warning,Turnover,Voluntary exits spike in Customer Success: 3.3% this month,"50 voluntary exits, 2.0× the department's usual rate for this time of year (1.6%)."
+2026-08,critical,Data quality,Batch 2026-08 rejected,missing columns: Department. File moved to quarantine/; nothing loaded.
+2026-08,info,Data quality,3 rows quarantined in 2026-08_resend,3 × departure before hire
+2026-09,info,Data quality,2 rows quarantined in 2026-09,2 × departure before hire
+2026-09,warning,Turnover,12-month voluntary turnover above target: 15.1%,Rolling 12-month voluntary turnover is above the 14% target.
+2026-09,warning,Turnover,Voluntary exits up in PA: 3.0% in 2026Q3,"15 voluntary exits, 1.4× the state's usual quarterly rate (2.1%)."
+2026-09,warning,Turnover,Voluntary exits up in TX: 7.1% in 2026Q3,"67 voluntary exits, 1.5× the state's usual quarterly rate (4.8%)."
+2026-09,info,Model,Risk model check 2026-Q3: ROC-AUC 0.719,Top 20% of scores captured 47% of voluntary leavers. Model retrained with the quarter's outcomes.

@@ -1,0 +1,3 @@
+Employee_ID,Name,Department,Job_Title,State,Hire_Date,Departure_Date,Status,Tenure_Years,Years_in_Current_Role,Performance_Rating,Job_Satisfaction_Score,Number_of_Promotions,Salary_Band,Remote_Status,Manager_Name,Manager_Tenure_Years,Exit_Type,Reason_for_Departure,rejection_reason
+EMP12084,Fatima Nguyen,Customer Success,Support Specialist,FL,1/28/2026,6/3/2025,Departed,0.11,0.18,,2.8,0,Entry,On-site,Carlos Wilson,18,Voluntary,Low pay,departure before hire
+EMP09086,Matthew Lopez,Operations,Operations Coordinator,TX,3/29/2021,1/25/2021,Departed,5.0,1.54,4.2,4.0,2,Entry,On-site,Kenji Hernandez,8,Voluntary,Better opportunity,departure before hire

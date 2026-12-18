@@ -1,0 +1,4 @@
+Employee_ID,Name,Department,Job_Title,State,Hire_Date,Departure_Date,Status,Tenure_Years,Years_in_Current_Role,Performance_Rating,Job_Satisfaction_Score,Number_of_Promotions,Salary_Band,Remote_Status,Manager_Name,Manager_Tenure_Years,Exit_Type,Reason_for_Departure,rejection_reason
+EMP04844,Kevin Wright,Customer Success,Support Specialist,WA,7/5/2022,2/20/2022,Departed,4.15,1.9,3.5,1.2,1,Entry,Remote,Betty Miller,16,Voluntary,Work-life balance,departure before hire
+EMP04525,Fatima Hill,Sales,Sales Manager,OH,4/5/2012,7/2/2011,Departed,14.34,2.36,4.7,4.3,4,Executive,Hybrid,William Thompson,16,Retirement,Retirement,departure before hire
+EMP09191,Wei Scott,Customer Success,Support Specialist,NY,9/21/2024,5/20/2024,Departed,1.87,1.53,3.3,1.7,0,Entry,Hybrid,Elizabeth Campbell,5,Voluntary,Relocation,departure before hire

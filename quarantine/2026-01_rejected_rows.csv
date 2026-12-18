@@ -1,0 +1,2 @@
+Employee_ID,Name,Department,Job_Title,State,Hire_Date,Departure_Date,Status,Tenure_Years,Years_in_Current_Role,Performance_Rating,Job_Satisfaction_Score,Number_of_Promotions,Salary_Band,Remote_Status,Manager_Name,Manager_Tenure_Years,Exit_Type,Reason_for_Departure,rejection_reason
+EMP07761,Wei Chen,Sales,Sales Executive,NY,2/10/2016,8/26/2015,Departed,9.91,2.2,3.6,3.0,4,Senior,Remote,Joshua Wright,8,Voluntary,Management issues,departure before hire

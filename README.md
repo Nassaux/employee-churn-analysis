@@ -5,9 +5,10 @@ Messy 15,000-row HR export → cleaning → statistics → SQL → decision tree
 
 **Main result:** voluntary turnover is driven by job satisfaction above all (42% of people scoring ≤ 2 left vs 3% above 4). It concentrates in entry-level Sales and Customer Success roles, among strong performers stuck in their role, and in Texas and California.
 
-`Python` · `pandas` · `scikit-learn` · `SciPy` · `SQL (DuckDB)` · `matplotlib / seaborn` · `Jupyter`
+`Python` · `pandas` · `scikit-learn` · `SciPy` · `SQL (DuckDB)` · `matplotlib / seaborn` · `Plotly` · `Jupyter` · `GitHub Actions`
 
-**Read:** [Step-by-step notebook](Q4_Employee_Turnover_Analysis.ipynb) · [Executive summary (PDF)](Q4_Turnover_Executive_Summary.pdf) · [SQL queries](sql/)
+**Live dashboard:** [nassaux.github.io/employee-churn-analysis](https://nassaux.github.io/employee-churn-analysis/), refreshed every month by an automated pipeline
+**Read:** [Step-by-step notebook](Q4_Employee_Turnover_Analysis.ipynb) · [Executive summary (PDF)](Q4_Turnover_Executive_Summary.pdf) · [SQL queries](sql/) · [Pipeline](#live-monitoring-pipeline)
 
 ![Executive summary](images/00_executive_summary.png)
 
@@ -86,6 +87,59 @@ Feature importances agree across methods: satisfaction is far ahead of everythin
 ## SQL
 The key checks and KPIs are also written in SQL ([`sql/`](sql/)) and run with DuckDB directly on the CSV files: data-quality checks on the raw export, quarterly turnover using a range join for headcount, Q4 by state against the department-mix expectation, a `PIVOT` by department and salary band, and a manager watchlist. Results match the notebook.
 
+## Live monitoring pipeline
+The notebook answers "what happened in 2025". The pipeline keeps the answer current: every month, a GitHub Actions job processes the new HR export, checks it, loads it, recomputes the KPIs, checks the risk model, raises alerts and republishes the [dashboard](https://nassaux.github.io/employee-churn-analysis/). It has run month by month through 2026 (January to November so far) and continues on the 2nd of each month.
+
+```mermaid
+flowchart LR
+    A[HR export<br/>incoming/YYYY-MM.csv] --> B{Data checks}
+    B -- broken file --> Q[quarantine/<br/>+ critical alert]
+    B -- bad rows --> R[quarantine/<br/>rejected rows]
+    B -- clean rows --> W[(warehouse/<br/>employees, load log)]
+    W --> K[KPIs: monthly,<br/>by department, by state]
+    W --> M[Risk model: score at quarter start,<br/>check at quarter end, retrain]
+    K --> L[Alert rules]
+    M --> L
+    L --> I[GitHub issues]
+    K --> D[Dashboard<br/>GitHub Pages]
+    M --> D
+    L --> D
+```
+
+| Step | What happens | Code |
+|---|---|---|
+| New export | The month's HR export lands in `incoming/` (simulated here: new hires, departures, promotions, quarterly pulse-survey scores, plus the usual mess) | [`simulate_month.py`](pipeline/simulate_month.py) |
+| Data checks | Expected columns and size, duplicate rows, label standardisation, valid IDs and dates, scores in range. A broken file is rejected whole; bad rows go to `quarantine/` with the reason | [`ingest.py`](pipeline/ingest.py) |
+| Warehouse | Each employee's record is upserted; every batch is logged | [`warehouse/`](warehouse/) |
+| KPIs | Monthly turnover by exit type, department and state; rolling 12-month voluntary rate | [`kpis.py`](pipeline/kpis.py) |
+| Model | Every current employee is scored at each quarter start; at quarter end, the scores are checked against who actually left (ROC-AUC, share of leavers in the top 20%), then the model is retrained | [`model.py`](pipeline/model.py) |
+| Alerts | Batch rejected, duplicate spike, 12-month turnover above target, department or state spike (compared with the same period last year, so the Q4 peak isn't a false alarm), satisfaction drop, weak model | [`alerts.py`](pipeline/alerts.py) |
+| Publish | Dashboard rebuilt; warnings become GitHub issues | [`dashboard.py`](pipeline/dashboard.py), [`monthly-refresh.yml`](.github/workflows/monthly-refresh.yml) |
+
+**What it caught in 2026** (the simulated storyline the monitoring had to find):
+- **April:** an export glitch duplicated 8% of rows → duplicate warning.
+- **June:** a Customer Success reorganisation → satisfaction down 0.87 in the June pulse, then a spike in voluntary exits in June and July.
+- **August:** the HR system shipped a file with a renamed column → batch rejected and quarantined, then the resend was loaded.
+- **Q3:** a competitor hiring in Texas → Texas voluntary turnover 1.5× its usual quarterly rate.
+- **Every quarter end:** rolling 12-month voluntary turnover still above the 14% target.
+- **Model:** ROC-AUC held at 0.72–0.73 each quarter; the top 20% of scores caught 46–51% of leavers.
+
+![Dashboard: turnover overview](images/dashboard_overview.png)
+
+The dashboard follows the same design as my [SDR KPI Dashboard](https://github.com/Nassaux/SDR-KPI-Dashboard): four pages, with filters by department, state, salary band, work arrangement and period.
+
+| Departments & States | Risk Model | Data Health & Alerts |
+|---|---|---|
+| ![](images/dashboard_departments_states.png) | ![](images/dashboard_risk_model.png) | ![](images/dashboard_data_health.png) |
+
+**Run it yourself:**
+```bash
+pip install -r requirements-pipeline.txt
+python -m pipeline.run bootstrap       # rebuild the warehouse from the 2025 baseline
+python -m pipeline.run month 2026-01   # process one month (repeat for each month)
+python -m pipeline.run latest          # what the monthly workflow runs
+```
+
 ## Recommendations for future hiring
 1. **Plan for the Q4 peak:** open pipelines for Sales and Customer Success in Q3; time retention bonuses after year-end.
 2. **Invest in the first two years:** realistic job previews, structured onboarding, 6- and 12-month check-ins.
@@ -109,6 +163,7 @@ The key checks and KPIs are also written in SQL ([`sql/`](sql/)) and run with Du
 | Turnover metrics | Quarterly rates on start-of-quarter headcount, exit-type split, department-mix-adjusted state comparison |
 | Statistics | Wilson confidence intervals, chi-square, Mann-Whitney U with effect sizes, binomial tests with Benjamini-Hochberg correction |
 | SQL | DuckDB: CTEs, range join, `FILTER` aggregates, `PIVOT`, `STRING_AGG` |
+| Pipeline | GitHub Actions monthly job, validation and quarantine, upsert, load log, alert rules, GitHub issues, model monitoring and retraining, static Plotly dashboard on GitHub Pages |
 | Modelling | Pipelines, logistic regression, decision tree and random forest with `GridSearchCV`, ROC-AUC / PR-AUC, confusion matrices, overfitting check, built-in and permutation importance, out-of-fold risk scoring, lift table |
 | Business | Illustrative cost of turnover (stated assumptions), hiring recommendations |
 
@@ -131,7 +186,12 @@ python build_summary.py             # rebuild the executive summary PDF
 | `data/generate_data.py` | Generator for the synthetic dataset |
 | `sql/` | SQL queries, runner and results |
 | `outputs/active_employee_risk_scores.csv` | Risk score and tier for each current employee |
-| `images/` | Charts exported from the notebook and the summary |
+| `images/` | Charts exported from the notebook, the summary and the dashboard |
+| `pipeline/` | Monthly pipeline: simulate export, checks and load, KPIs, model, alerts, dashboard, issues |
+| `incoming/` · `quarantine/` | Raw monthly exports as received · rejected files and rows |
+| `warehouse/` | Clean tables: employees, load log, KPIs, satisfaction, model checks, risk scores, alerts |
+| `docs/` | Live dashboard (GitHub Pages) |
+| `.github/workflows/monthly-refresh.yml` | The monthly job |
 | `build_summary.py` | Builds the summary PDF and its charts |
 
 *Author: Antoine Nassaux*

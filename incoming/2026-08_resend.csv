@@ -1,0 +1,432 @@
+Employee_ID,Name,Department,Job_Title,State,Hire_Date,Departure_Date,Status,Tenure_Years,Years_in_Current_Role,Performance_Rating,Job_Satisfaction_Score,Number_of_Promotions,Salary_Band,Remote_Status,Manager_Name,Manager_Tenure_Years,Exit_Type,Reason_for_Departure
+EMP13279,Ashley Lopez,Operations,Operations Coordinator,CO,8/14/2026,,Active,0.05,0.08,,3.8,0,Entry,Hybrid,Michelle Chen,2,,
+EMP13446,Nancy Harris,HR,HR Coordinator,CA,8/7/2026,,Active,0.07,0.08,,4.0,0,Entry,Remote,Amanda Martinez,7,,
+EMP08288,Elizabeth Williams,Customer Success,CSM,TX,4/11/2019,8/2/2026,Departed,7.31,6.62,3.3,1.0,0,Mid,On-site,Luis Garcia,5,Voluntary,Company culture
+EMP08288,Elizabeth Williams,Customer Success,CSM,TX,4/11/2019,8/2/2026,Departed,7.31,6.62,3.3,1.0,0,Mid,On-site,Luis Garcia,5,Voluntary,Company culture
+EMP10467,Emily Davis,Operations,Supply Chain Analyst,OH,1/5/2024,,Active,2.65,0.08,4.6,3.1,1,Mid,Remote,Michelle Sanchez,2,,
+EMP13421,Mary Smith,Sales,Sales Development Rep,TX,8/1/2026,,Active,0.08,0.08,,2.6,0,Entry,On-site,Lisa Jackson,14,,
+EMP05671,Paul Lee,Finance,Financial Analyst,NY,12/19/2018,8/26/2026,Departed,7.69,3.13,3.6,2.8,2,Mid,On-site,Ashley Gonzalez,7,Voluntary,Low pay
+EMP09959,Omar Singh,Sales,Sales Executive,CA,12/30/2015,8/19/2026,Departed,10.64,3.16,3.7,3.8,2,Senior,On-site,Daniel Davis,6,Retirement,Retirement
+EMP00218,Andrew Carter,Sales,Sales Development Rep,VA,6/28/2025,8/20/2026,Departed,1.14,1.15,2.9,2.4,0,Entry,Remote,Ashley Martin,19,Involuntary,Policy violation
+EMP13416,Fatima Rodriguez,HR,HR Coordinator,TX,8/12/2026,,Active,0.05,0.08,,4.7,0,Entry,On-site,Robert Harris,15,,
+EMP13319,Mei Walker,Finance,Controller,GA,8/20/2026,,Active,0.03,0.08,,3.6,0,Senior,Remote,Wei Robinson,13,,
+EMP13372,Joshua Martinez,HR,Recruiter,WA,8/28/2026,,Active,0.01,0.08,,3.7,0,Mid,On-site,Fatima Hall,10,,
+EMP04844,Kevin Wright,Customer Success,Support Specialist,WA,7/5/2022,2/20/2022,Departed,4.15,1.9,3.5,1.2,1,Entry,Remote,Betty Miller,16,Voluntary,Work-life balance
+EMP13418,James Lewis,Customer Success,Customer Success Manager,NY,8/5/2026,,Active,0.07,0.08,,3.5,0,Senior,Hybrid,Elizabeth Campbell,5,,
+EMP05615,Lisa Gonzalez,Engineering,Senior Engineer,WI,11/2/2021,,Active,4.83,0.08,4.5,4.4,3,Senior,On-site,Karen King,17,,
+EMP13415,Sarah Anderson,Engineering,Junior Engineer,CO,8/27/2026,,Active,0.01,0.08,,2.2,0,Entry,Remote,Betty Williams,17,,
+EMP13483,Linda Lopez,Engineering,Junior Engineer,NJ,8/27/2026,,Active,0.01,0.08,,4.1,0,Entry,Hybrid,Ana Williams,4,,
+EMP03920,Lisa Hernandez,HR,Recruiter,IL,9/28/2024,8/31/2026,Departed,1.92,1.63,3.2,2.9,0,Mid,On-site,Brian Roberts,1,Voluntary,Low pay
+EMP12911,Patricia Anderson,Sales,Account Executive,NY,6/23/2026,8/5/2026,Departed,0.12,0.18,,2.9,0,Mid,Hybrid,Luis Thompson,7,Voluntary,Better opportunity
+EMP13384,Matthew Johnson,Operations,Process Analyst,CO,8/7/2026,,Active,0.07,0.08,,4.2,0,Senior,Hybrid,Michelle Chen,2,,
+EMP13349,Elizabeth Singh,Finance,Financial Analyst,NJ,8/22/2026,,Active,0.02,0.08,,4.1,0,Mid,On-site,Amanda Harris,9,,
+EMP10990,Michelle Green,Operations,Operations Coordinator,TX,7/6/2021,8/27/2026,Departed,5.14,3.16,2.9,3.9,1,Entry,On-site,Brian Nguyen,20,Voluntary,Low pay
+EMP04839,Yuki Jones,Customer Success,Support Specialist,WA,9/27/2021,8/15/2026,Departed,4.88,4.89,4.9,2.5,0,Entry,On-site,Richard Moore,5,Voluntary,Relocation
+EMP13308,Diego Lopez,HR,HR Coordinator,NY,8/16/2026,,Active,0.04,0.08,,3.0,0,Entry,On-site,Donna Clark,3,,
+EMP13377,Patricia Williams,Operations,Operations Coordinator,MA,8/22/2026,,Active,0.02,0.08,,3.2,0,Entry,On-site,Brian Torres,18,,
+EMP13411,John Anderson,Customer Success,Support Specialist,PA,8/6/2026,,Active,0.07,0.08,,3.9,0,Entry,Remote,Luis Johnson,18,,
+EMP12911,Patricia Anderson,Sales,Account Executive,NY,6/23/2026,8/5/2026,Departed,0.12,0.18,,2.9,0,Mid,Hybrid,Luis Thompson,7,Voluntary,Better opportunity
+EMP13354,Anthony Wilson,Customer Success,Support Specialist,TX,8/19/2026,,Active,0.03,0.08,,3.8,0,Entry,On-site,Elizabeth Allen,6,,
+EMP10505,Richard Johnson,Customer Success,Support Specialist,PA,9/25/2022,8/4/2026,Departed,3.86,3.87,3.6,1.5,0,Entry,On-site,Emily Thomas,14,Voluntary,Relocation
+EMP06389,Mei Martin,Operations,Supply Chain Analyst,MO,3/10/2020,,Active,6.48,0.08,4.2,4.2,5,Mid,Remote,Jessica Nguyen,18,,
+EMP09328,William White,Engineering,Junior Engineer,MI,8/11/2023,8/22/2026,Departed,3.03,2.39,3.1,3.6,0,Entry,Hybrid,Raj Chen,13,Voluntary,Lack of growth
+EMP13282,Elizabeth Davis,Finance,Accountant,NC,8/9/2026,,Active,0.06,0.08,,3.2,0,Entry,On-site,Sarah King,9,,
+EMP10388,John Thompson,Finance,Accountant,NY,8/2/2022,8/5/2026,Departed,4.01,1.43,3.1,2.5,2,Entry,On-site,James Khan,8,Voluntary,Low pay
+EMP13420,Sofia Chen,Operations,Operations Coordinator,MA,8/4/2026,,Active,0.07,0.08,,3.8,0,Entry,On-site,Mary Jackson,18,,
+EMP11467,Andrew Khan,HR,People Operations Manager,VA,8/30/2013,,Active,13.0,0.08,3.8,4.4,2,Senior,On-site,Nancy Mitchell,16,,
+EMP13434,Michael Davis,Sales,Account Executive,NC,8/24/2026,,Active,0.02,0.08,,3.3,0,Mid,On-site,Elizabeth Baker,10,,
+EMP13348,Joshua Smith,Sales,Sales Development Rep,MD,8/15/2026,,Active,0.04,0.08,,3.9,0,Entry,Remote,Daniel Anderson,17,,
+EMP05114,Barbara Anderson,Customer Success,Support Specialist,CA,8/7/2023,8/27/2026,Departed,3.06,2.12,2.9,3.4,1,Entry,On-site,Lisa Brown,17,Voluntary,Work-life balance
+EMP12686,Camila Martinez,Engineering,Junior Engineer,MD,4/15/2026,8/12/2026,Departed,0.33,0.37,,3.9,0,Entry,Remote,Paul Clark,5,Involuntary,Performance
+EMP13300,Joshua Chen,Marketing,Marketing Coordinator,MA,8/17/2026,,Active,0.04,0.08,,4.6,0,Entry,On-site,Michael Singh,3,,
+EMP12261,Fatima White,Customer Success,Support Specialist,AZ,2/4/2026,8/12/2026,Departed,0.52,0.52,,2.3,0,Entry,On-site,Linda Gonzalez,18,Voluntary,Company culture
+EMP06048,John Adams,Customer Success,Support Manager,NC,1/27/2015,,Active,11.59,0.08,3.7,2.9,3,Executive,Hybrid,Melissa Campbell,20,,
+EMP13427,Kevin King,Engineering,Junior Engineer,TX,8/9/2026,,Active,0.06,0.08,,3.6,0,Entry,Remote,Matthew Johnson,1,,
+EMP04948,Ana Brown,Operations,Supply Chain Analyst,NY,9/3/2022,8/4/2026,Departed,3.92,0.35,4.2,3.6,4,Mid,On-site,Susan Taylor,19,Voluntary,Work-life balance
+EMP13356,Kevin Clark,marketing,Marketing Coordinator,CA,8/19/2026,,Active,0.03,0.08,,4.4,0,Entry,Remote,Camila Chen,20,,
+EMP07850,Betty Kim,Customer Success,Customer Success Manager,NJ,4/14/2021,8/20/2026,Departed,5.35,5.35,3.9,1.8,0,Senior,On-site,Anthony Allen,8,Voluntary,Lack of growth
+EMP12567,Fatima Miller,Finance,Controller,MA,4/11/2026,8/26/2026,Departed,0.38,0.41,,2.2,0,Senior,Hybrid,Emily Martin,14,Voluntary,Lack of growth
+EMP13328,Priya Williams,Finance,Controller,TX,8/21/2026,,Active,0.03,0.08,,2.4,0,Senior,Remote,John Chen,14,,
+EMP13078,Ashley Johnson,Sales,Sales Development Rep,TX,7/12/2026,8/17/2026,Departed,0.1,0.13,,3.9,0,Entry,On-site,Robert Thompson,13,Voluntary,Relocation
+EMP13380,Yuki King,Finance,Financial Analyst,WA,8/9/2026,,Active,0.06,0.08,,4.0,0,Mid,Hybrid,Mark Allen,17,,
+EMP12137,Elizabeth Garcia,Engineering,Junior Engineer,TX,1/1/2026,8/13/2026,Departed,0.61,0.61,,3.5,0,Entry,Hybrid,Emily Allen,7,Voluntary,Management issues
+EMP01141,Nancy Ali,Sales,Sales Development Rep,TX,6/21/2019,8/3/2026,Departed,7.12,5.81,3.4,2.5,0,Entry,On-site,Karen Flores,14,Voluntary,Relocation
+EMP13413,Ashley Garcia,HR,HR Coordinator,WA,8/12/2026,,Active,0.05,0.08,,4.8,0,Entry,On-site,Priya Mitchell,20,,
+EMP07725,Raj Miller,Customer Success,Support Specialist,NY,4/9/2023,8/20/2026,Departed,3.36,1.58,4.0,1.1,2,Entry,Remote,Camila Torres,16,Voluntary,Management issues
+EMP06663,Brian Brown,Finance,Finance Manager,NY,2/22/2013,8/4/2026,Departed,13.45,13.45,2.8,2.8,0,Executive,On-site,James Khan,8,Involuntary,Performance
+EMP04807,Karen Jones,Finance,Controller,WA,9/3/2014,8/7/2026,Departed,11.93,2.16,3.9,2.3,6,Senior,On-site,Priya Lewis,10,Retirement,Retirement
+EMP13428,John Martinez,Sales,Sales Development Rep,TX,8/20/2026,,Active,0.03,0.08,,3.3,0,Entry,Remote,Andrew Perez,16,,
+EMP13347,James Singh,Marketing,Marketing Coordinator,MD,8/7/2026,,Active,0.07,0.08,,4.0,0,Entry,On-site,Ashley Nelson,7,,
+EMP13314,Matthew Clark,Engineering,Junior Engineer,NY,8/1/2026,,Active,0.08,0.08,,3.5,0,Entry,Hybrid,Ana Wilson,14,,
+EMP13463,Matthew Khan,Operations,Operations Coordinator,MD,8/25/2026,,Active,0.02,0.08,,3.2,0,Entry,Remote,Fatima Lopez,11,,
+EMP13405,Mei Smith,Sales,Sales Development Rep,WA,8/19/2026,,Active,0.03,0.08,,1.7,0,Entry,Hybrid,Donna Young,19,,
+EMP11093,Sarah Carter,Sales,Sales Manager,CO,5/5/2013,8/26/2026,Departed,13.31,0.24,4.4,4.1,3,Executive,Remote,Karen Jackson,17,Retirement,Retirement
+EMP07119,Anthony Wilson,Engineering,Junior Engineer,WA,6/18/2018,8/8/2026,Departed,8.14,1.64,4.0,3.0,6,Entry,Remote,Melissa Ali,5,Voluntary,Relocation
+EMP13330,Anthony Davis,Sales,Sales Development Rep,GA,8/17/2026,,Active,0.04,0.08,,3.6,0,Entry,Hybrid,Patricia Williams,16,,
+EMP13409,Emily Young,Customer Success,Support Specialist,IL,8/27/2026,,Active,0.01,0.08,,3.2,0,Entry,Hybrid,Susan Ali,11,,
+EMP13366,Omar Young,Customer Success,CSM,GA,8/19/2026,,Active,0.03,0.08,,3.9,0,Mid,Hybrid,Linda Davis,2,,
+EMP10203,Kevin Rivera,Engineering,Junior Engineer,FL,12/30/2024,8/25/2026,Departed,1.65,1.65,3.8,1.7,0,Entry,Remote,Steven Hernandez,18,Voluntary,Relocation
+EMP07085,Amanda Kim,Customer Success,Customer Success Manager,CA,10/9/2012,8/27/2026,Departed,13.88,5.27,3.8,1.7,1,Senior,On-site,Priya Anderson,9,Voluntary,Work-life balance
+EMP09076,Fatima Walker,Customer Success,Support Specialist,WA,3/30/2025,8/20/2026,Departed,1.39,0.98,3.2,1.9,1,Entry,Hybrid,Kenji Scott,19,Voluntary,Company culture
+EMP01013,Carol Ramirez,Marketing,Marketing Coordinator,CO,8/12/2021,8/14/2026,Departed,5.0,1.81,4.1,3.5,2,Entry,Hybrid,Kevin Khan,19,Voluntary,Company culture
+EMP13430,James Hill,Sales,Sales Executive,NC,8/29/2026,,Active,0.01,0.08,,2.5,0,Senior,Remote,Lisa Robinson,7,,
+EMP10995,Brian Nguyen,Customer Success,Support Manager,MA,4/27/2018,8/21/2026,Departed,8.32,3.39,4.2,2.8,2,Executive,Hybrid,James Nguyen,15,Voluntary,Lack of growth
+EMP00424,Fatima Adams,Customer Success,Customer Success Manager,FL,4/27/2023,8/29/2026,Departed,3.34,1.83,3.2,2.5,2,Senior,Hybrid,Linda Nguyen,4,Voluntary,Company culture
+EMP13469,Mary Flores,Operations,Process Analyst,PA,8/24/2026,,Active,0.02,0.08,,4.0,0,Senior,On-site,Susan Roberts,1,,
+EMP13419,James Singh,Operations,Operations Coordinator,FL,8/31/2026,,Active,0.0,0.08,,2.7,0,Entry,On-site,Priya Wright,9,,
+EMP09962,Joseph Carter,Sales,Sales Executive,MA,1/17/2016,8/20/2026,Departed,10.59,2.85,4.1,3.4,5,Senior,Hybrid,Barbara Sanchez,11,Retirement,Retirement
+EMP13443,John Taylor,Customer Success,Support Specialist,CO,8/11/2026,,Active,0.05,0.08,,4.1,0,Entry,On-site,Yuki Martin,4,,
+EMP13387,Yuki Perez,OPERATIONS,Process Analyst,MA,8/1/2026,,Active,0.08,0.08,,3.5,0,Senior,Remote,Brian Torres,18,,
+EMP09316,Emily Anderson,Sales,Sales Manager,NC,3/14/2017,,Active,9.46,0.08,3.7,2.2,2,Executive,On-site,Ana Jones,9,,
+EMP13474,Camila Perez,Engineering,Junior Engineer,VA,8/27/2026,,Active,0.01,0.08,,3.7,0,Entry,On-site,David Rodriguez,4,,
+EMP05713,Omar Scott,Sales,Sales Manager,WA,11/25/2013,8/23/2026,Departed,12.74,6.62,3.4,3.2,1,Executive,Hybrid,John Walker,18,Voluntary,Low pay
+EMP13368,Diego Chen,Customer Success,Support Specialist,CA,8/27/2026,,Active,0.01,0.08,,4.1,0,Entry,Hybrid,Lisa Miller,11,,
+EMP11157,Steven Khan,Sales,Account Executive,MA,11/14/2019,,Active,6.8,0.08,3.9,3.1,2,Mid,On-site,Nancy Gonzalez,4,,
+EMP06629,Mei Flores,Customer Success,Support Specialist,WA,5/19/2021,8/19/2026,Departed,5.25,5.13,3.4,2.4,0,Entry,Hybrid,Paul Lopez,15,Voluntary,Better opportunity
+EMP13447,Nancy Lee,Sales,Sales Development Rep,MA,8/6/2026,,Active,0.07,0.08,,5.0,0,Entry,Hybrid,Jessica Anderson,14,,
+EMP13404,Kevin Johnson,Operations,Operations Coordinator,NY,8/30/2026,,Active,0.0,0.08,,3.9,0,Entry,Hybrid,Karen Kim,11,,
+EMP13442,Wei Clark,Sales,Sales Development Rep,FL,8/29/2026,,Active,0.01,0.08,,4.5,0,Entry,Remote,Patricia Williams,16,,
+EMP13066,Ana Harris,Customer Success,Support Specialist,FL,6/3/2026,8/19/2026,Departed,0.21,0.22,,3.3,0,Entry,Remote,David Flores,19,Voluntary,Management issues
+EMP13350,Luis Anderson,Finance,Accountant,NY,8/11/2026,,Active,0.05,0.08,,4.8,0,Entry,Hybrid,Linda Harris,14,,
+EMP13307,Emily Rodriguez,Customer Success,CSM,IL,8/30/2026,,Active,0.0,0.08,,2.5,0,Mid,Hybrid,Charles Anderson,7,,
+EMP13475,Matthew Johnson,Operations,Supply Chain Analyst,AZ,8/25/2026,,Active,0.02,0.08,,3.4,0,Mid,On-site,Donna Anderson,8,,
+EMP01133,Michelle Miller,Marketing,Content Strategist,OH,6/12/2019,8/15/2026,Departed,7.18,7.18,3.4,2.7,0,Mid,On-site,Joseph Thompson,16,Voluntary,Low pay
+EMP06590,Ashley Anderson,Marketing,Marketing Coordinator,IL,8/1/2023,8/30/2026,Departed,3.08,2.67,3.4,3.0,0,Entry,On-site,Fatima Kim,5,Voluntary,Low pay
+EMP10105,David Lewis,Engineering,Senior Engineer,PA,4/14/2016,8/8/2026,Departed,10.32,10.32,3.3,4.2,0,Senior,Hybrid,Sarah Anderson,15,Retirement,Retirement
+EMP13344,Fatima Jones,Operations,Operations Coordinator,CA,8/12/2026,,Active,0.05,0.08,,4.1,0,Entry,Remote,Raj Rivera,10,,
+EMP02959,Luis Davis,Operations,Process Analyst,TX,8/4/2022,8/2/2026,Departed,3.99,1.69,3.7,1.8,2,Senior,On-site,Diego Wright,11,Voluntary,Work-life balance
+EMP11467,Andrew Khan,HR,People Operations Manager,VA,8/30/2013,,Active,13.0,0.08,3.8,4.4,2,Senior,On-site,Nancy Mitchell,16,,
+EMP13324,Patricia Martinez,Sales,Account Executive,MO,8/1/2026,,Active,0.08,0.08,,3.5,0,Mid,On-site,Richard Young,12,,
+EMP11913,Brian Martinez,Sales,Sales Executive,TX,12/15/2018,8/25/2026,Departed,7.69,3.83,2.0,2.1,1,Senior,Hybrid,Jennifer Baker,2,Voluntary,Better opportunity
+EMP10740,Camila Wilson,Customer Success,Support Specialist,TN,4/12/2023,8/28/2026,Departed,3.38,1.72,2.6,1.3,2,Entry,On-site,Thomas Brown,10,Voluntary,Low pay
+EMP06180,Jessica Kim,Engineering,Junior Engineer,CA,10/21/2024,8/28/2026,Departed,1.85,1.85,3.7,2.1,0,Entry,On-site,William Martin,19,Retirement,Retirement
+EMP07417,Andrew Johnson,Finance,Accountant,NJ,2/4/2025,8/29/2026,Departed,1.56,1.22,3.6,3.7,0,Entry,Hybrid,Amanda Harris,9,Voluntary,Career change
+EMP01127,Elizabeth Moore,Customer Success,Customer Success Manager,AZ,11/27/2019,8/24/2026,Departed,6.74,2.33,3.4,2.8,4,Senior,Hybrid,Kenji Young,16,Voluntary,Company culture
+EMP13305,Nancy Nguyen,Operations,Operations Coordinator,TX,8/21/2026,,Active,0.03,0.08,,3.3,0,Entry,Hybrid,Richard Rodriguez,20,,
+EMP13325,Yuki Young,HR,People Operations Manager,VA,8/28/2026,,Active,0.01,0.08,,3.6,0,Senior,On-site,Nancy Mitchell,16,,
+EMP13458,Priya Martinez,Operations,Operations Coordinator,NY,8/12/2026,,Active,0.05,0.08,,3.3,0,Entry,On-site,Mary Martinez,5,,
+EMP13311,Robert Patel,Engineering,Junior Engineer,CA,8/6/2026,,Active,0.07,0.08,,3.6,0,Entry,Hybrid,Andrew Ramirez,6,,
+EMP13371,Michael Perez,Sales,Account Executive,PA,8/6/2026,,Active,0.07,0.08,,2.7,0,Mid,Remote,Andrew Kim,17,,
+EMP13438,Elizabeth Walker,Customer Success,Support Specialist,NJ,8/5/2026,,Active,0.07,0.08,,3.5,0,Entry,On-site,James Wilson,11,,
+EMP07939,David Garcia,Marketing,Growth Marketing Manager,OH,11/17/2018,8/22/2026,Departed,7.76,3.42,3.9,2.7,2,Senior,On-site,Joseph Thompson,16,Voluntary,Career change
+EMP13378,Linda Smith,Engineering,DevOps Engineer,TX,8/3/2026,,Active,0.08,0.08,,3.7,0,Mid,On-site,Ana Adams,13,,
+EMP05191,Donna Scott,Marketing,Content Strategist,CO,4/12/2015,8/22/2026,Departed,11.36,4.24,4.2,1.7,1,Mid,On-site,Anthony Perez,13,Voluntary,Low pay
+EMP13352,John Martinez,Customer Success,CSM,TX,8/24/2026,,Active,0.02,0.08,,3.7,0,Mid,Remote,Melissa Hall,2,,
+EMP13477,Ashley Taylor,Engineering,Junior Engineer,FL,8/29/2026,,Active,0.01,0.08,,3.1,0,Entry,Hybrid,Sarah Green,7,,
+EMP09530,Lisa Singh,Customer Success,Customer Success Manager,TX,12/23/2021,,Active,4.69,0.08,5.0,2.5,3,Senior,Hybrid,Elizabeth Allen,6,,
+EMP08832,Mark Nelson,Operations,Operations Manager,WA,5/30/2021,,Active,5.25,0.08,4.1,3.9,3,Executive,On-site,Sarah Sanchez,9,,
+EMP13336,Raj Nguyen,Engineering,Junior Engineer,AZ,8/22/2026,,Active,0.02,0.08,,3.6,0,Entry,Hybrid,Patricia Hill,12,,
+EMP13340,Sofia Brown,Finance,Financial Analyst,WI,8/17/2026,,Active,0.04,0.08,,4.3,0,Mid,Hybrid,Sarah Smith,20,,
+EMP13291,Jennifer Wilson,Engineering,Senior Engineer,AZ,8/22/2026,,Active,0.02,0.08,,3.9,0,Senior,On-site,Elizabeth Gonzalez,5,,
+EMP13470,Luis Young,Finance,Controller,TX,8/22/2026,,Active,0.02,0.08,,5.0,0,Senior,Remote,John Chen,14,,
+EMP09086,Matthew Lopez,Operations,Operations Coordinator,TX,3/29/2021,8/3/2026,Departed,5.35,1.88,4.2,3.4,2,Entry,On-site,Kenji Hernandez,8,Voluntary,Better opportunity
+EMP04245,Joseph Brown,Engineering,DevOps Engineer,CO,6/8/2024,,Active,2.23,0.08,5.0,4.6,1,Mid,Remote,Lisa Ali,16,,
+EMP08356,Kevin Gonzalez,Customer Success,Customer Success Manager,NC,4/30/2015,8/8/2026,Departed,11.27,2.79,4.0,3.1,2,Senior,Hybrid,Sarah Lewis,14,Voluntary,Better opportunity
+EMP13385,Anthony Perez,customer success,Support Specialist,IL,8/23/2026,,Active,0.02,0.08,,3.4,0,Entry,Remote,Susan Ali,11,,
+EMP13315,Priya Khan,Engineering,Junior Engineer,NY,8/1/2026,,Active,0.08,0.08,,4.0,0,Entry,Remote,Joshua Thomas,5,,
+EMP13365,Diego Davis,Finance,Financial Analyst,IL,8/24/2026,,Active,0.02,0.08,,4.1,0,Mid,Hybrid,Robert Flores,10,,
+EMP07760,Priya Anderson,Customer Success,Customer Success Manager,TX,9/22/2013,8/24/2026,Departed,12.92,4.13,3.9,3.3,3,Senior,Remote,David Green,17,Retirement,Retirement
+EMP11607,Omar Chen,HR,Recruiter,IL,7/27/2024,,Active,2.09,0.08,3.6,5.0,2,Mid,Hybrid,Yuki Martinez,3,,
+EMP08105,John Hall,HR,People Operations Manager,GA,6/28/2025,,Active,1.17,0.08,4.0,4.4,1,Senior,Remote,Donna Ali,11,,
+EMP10779,Luis Campbell,Engineering,Junior Engineer,TX,8/8/2022,8/31/2026,Departed,4.06,4.07,3.2,4.0,0,Entry,Remote,Nancy Mitchell,16,Voluntary,Relocation
+EMP13338,Ashley Walker,Engineering,Junior Engineer,TX,8/12/2026,,Active,0.05,0.08,,3.8,0,Entry,Remote,Fatima Thomas,19,,
+EMP09803,Charles Campbell,Operations,Process Analyst,VA,8/25/2013,8/10/2026,Departed,12.96,6.34,3.8,4.1,1,Senior,On-site,Matthew Ali,13,Voluntary,Low pay
+EMP02467,Robert Miller,Customer Success,Support Manager,TX,3/18/2014,8/2/2026,Departed,12.38,5.76,3.3,1.7,2,Executive,Hybrid,Melissa Hall,2,Voluntary,Better opportunity
+EMP13346,James Young,Engineering,DevOps Engineer,NC,8/23/2026,,Active,0.02,0.08,,3.4,0,Mid,On-site,Sarah Smith,20,,
+EMP00605,Matthew Jones,Customer Success,Customer Success Manager,NC,4/29/2018,8/18/2026,Departed,8.3,2.95,2.4,2.7,2,Senior,Hybrid,Mark Wright,11,Involuntary,Performance
+EMP13318,Yuki King,Engineering,Junior Engineer,GA,8/13/2026,,Active,0.05,0.08,,3.2,0,Entry,Hybrid,Jennifer Baker,2,,
+EMP13423,Daniel King,HR,People Operations Manager,WA,8/18/2026,,Active,0.04,0.08,,3.4,0,Senior,Hybrid,John Jones,19,,
+EMP13395,John Rodriguez,Operations,Operations Coordinator,TX,8/14/2026,,Active,0.05,0.08,,3.8,0,Entry,On-site,Diego Wright,11,,
+EMP02027,Daniel Moore,Sales,Account Executive,NY,5/4/2020,8/19/2026,Departed,6.29,1.81,3.9,2.7,2,Mid,Hybrid,Betty Johnson,16,Voluntary,Better opportunity
+EMP13472,Daniel Martinez,Operations,Supply Chain Analyst,CA,8/10/2026,,Active,0.06,0.08,,3.3,0,Mid,Remote,Karen Rodriguez,13,,
+EMP10181,Jessica Martinez,Engineering,Senior Engineer,NC,12/7/2020,,Active,5.73,0.08,4.0,4.8,3,Senior,Remote,Joseph Jones,3,,
+EMP01196,Patricia Wright,Customer Success,Support Specialist,PA,1/13/2021,8/10/2026,Departed,5.57,3.19,3.9,2.3,1,Entry,On-site,Daniel Martin,7,Voluntary,Lack of growth
+EMP01912,Sofia Baker,Operations,Supply Chain Analyst,IL,9/1/2020,8/28/2026,Departed,5.99,4.34,3.4,2.4,1,Mid,Onsite,James Johnson,5,Voluntary,Management issues
+EMP07875,Ashley Thomas,Customer Success,Customer Success Manager,WA,5/23/2022,8/23/2026,Departed,4.25,1.43,3.5,1.9,3,Senior,On-site,Jessica Hill,4,Voluntary,Career change
+EMP02967,Luis Adams,Sales,Sales Manager,TN,12/4/2017,,Active,8.74,0.08,4.1,4.1,1,Executive,Remote,Yuki Scott,18,,
+EMP13280,Matthew Thompson,Operations,Operations Coordinator,GA,8/19/2026,,Active,0.03,0.08,,2.4,0,Entry,On-site,Ana White,5,,
+EMP13453,Michael Walker,Finance,Financial Analyst,NJ,8/17/2026,,Active,0.04,0.08,,3.6,0,Mid,On-site,Amanda Harris,9,,
+EMP13424,Elizabeth Garcia,Finance,Accountant,MA,8/3/2026,,Active,0.08,0.08,,4.3,0,Entry,Remote,Patricia Chen,4,,
+EMP13416,Fatima Rodriguez,HR,HR Coordinator,TX,8/12/2026,,Active,0.05,0.08,,4.7,0,Entry,On-site,Robert Harris,15,,
+EMP13304,Diego Moore,Customer Success,CSM,PA,8/27/2026,,Active,0.01,0.08,,3.5,0,Mid,Remote,Emily Thomas,14,,
+EMP13326,Kenji Martinez,Customer Success,Support Specialist,NJ,8/30/2026,,Active,0.0,0.08,,2.7,0,Entry,Hybrid,Jessica Kim,19,,
+EMP13303,Nancy Rodriguez,Customer Success,Support Specialist,NJ,8/17/2026,,Active,0.04,0.08,,3.4,0,Entry,On-site,Jessica Kim,19,,
+EMP09745,Joseph Davis,Customer Success,CSM,TX,4/9/2022,8/15/2026,Departed,4.35,2.03,3.5,3.5,1,Mid,Hybrid,Patricia Roberts,3,Voluntary,Better opportunity
+EMP04525,Fatima Hill,Sales,Sales Manager,OH,4/5/2012,7/2/2011,Departed,14.34,2.36,4.7,4.3,4,Executive,Hybrid,William Thompson,16,Retirement,Retirement
+EMP13333,Kenji Garcia,Engineering,Junior Engineer,TX,8/31/2026,,Active,0.0,0.08,,3.2,0,Entry,On-site,Richard Brown,19,,
+EMP13295,Yuki Anderson,HR,Recruiter,FL,8/5/2026,,Active,0.07,0.08,,4.2,0,Mid,On-site,Michelle Moore,7,,
+EMP13399,Omar Hill,Customer Success,CSM,MI,8/4/2026,,Active,0.07,0.08,,3.7,0,Mid,Remote,Charles Sanchez,8,,
+EMP13479,Diego Lee,Customer Success,Support Specialist,CA,8/8/2026,,Active,0.06,0.08,,3.6,0,Entry,Hybrid,Richard Kim,9,,
+EMP10190,Diego Scott,Engineering,DevOps Engineer,WA,1/9/2017,8/31/2026,Departed,9.64,4.13,2.9,3.5,1,Mid,On-site,Michelle Rivera,9,Voluntary,Relocation
+EMP13283,Luis Lewis,Sales,Account Executive,MA,8/25/2026,,Active,0.02,0.08,,3.2,0,Mid,Remote,Diego Allen,6,,
+EMP10426,Raj King,Finance,Accountant,TX,12/3/2020,8/19/2026,Departed,5.71,1.92,2.7,1.5,2,Entry,On-site,Kenji Rivera,1,Voluntary,Low pay
+EMP10146,Patricia Brown,Engineering,Junior Engineer,OH,2/6/2024,8/7/2026,Departed,2.5,2.5,3.5,3.2,0,Entry,Hybrid,John Thompson,19,Voluntary,Low pay
+EMP05740,Omar Thomas,Engineering,Senior Engineer,TX,1/8/2024,,Active,2.64,0.08,3.7,3.9,2,Senior,Hybrid,Linda Sanchez,16,,
+EMP13337,Carlos Perez,Engineering,DevOps Engineer,IL,8/22/2026,,Active,0.02,0.08,,4.2,0,Mid,Remote,Ana Ramirez,19,,
+EMP13178,Patricia White,Engineering,Senior Engineer,TN,7/31/2026,8/18/2026,Departed,0.05,0.13,,4.0,0,Senior,Remote,Sofia Patel,18,Voluntary,Low pay
+EMP02910,Michelle Miller,Marketing,Marketing Coordinator,PA,9/26/2024,8/4/2026,Departed,1.85,1.86,3.7,3.4,0,Entry,Remote,David Flores,19,Voluntary,Low pay
+EMP03774,Kevin Brown,HR,People Operations Manager,PA,2/9/2020,8/22/2026,Departed,6.53,4.27,2.8,3.3,0,Senior,Remote,Ashley Nelson,7,Involuntary,Restructuring
+EMP06884,Betty White,Engineering,Senior Engineer,MI,12/3/2019,8/17/2026,Departed,6.7,6.36,2.3,2.9,0,Senior,Hybrid,Daniel Thomas,3,Involuntary,Policy violation
+EMP13461,Omar Nguyen,Sales,Sales Development Rep,FL,8/5/2026,,Active,0.07,0.08,,4.6,0,Entry,Hybrid,Amanda Ramirez,15,,
+EMP09191,Wei Scott,Customer Success,Support Specialist,NY,9/21/2024,5/20/2024,Departed,1.87,1.53,3.3,1.7,0,Entry,Hybrid,Elizabeth Campbell,5,Voluntary,Relocation
+EMP13321,John White,Engineering,Junior Engineer,AZ,8/26/2026,,Active,0.01,0.08,,4.5,0,Entry,On-site,Elizabeth Gonzalez,5,,
+EMP03235,Mary Gonzalez,Operations,Supply Chain Analyst,TX,3/13/2022,8/2/2026,Departed,4.39,3.04,3.9,2.8,1,Mid,On-site,Betty Ramirez,11,Voluntary,Lack of growth
+EMP13364,Priya Brown,Customer Success,Support Specialist,MA,8/20/2026,,Active,0.03,0.08,,3.4,0,Entry,Remote,Michelle Brown,15,,
+EMP13471,Luis Thompson,Sales,Sales Executive,MA,8/22/2026,,Active,0.02,0.08,,4.2,0,Senior,Hybrid,Andrew Martin,16,,
+EMP04183,Michelle Ramirez,Marketing,Growth Marketing Manager,WA,6/19/2018,8/8/2026,Departed,8.14,3.21,3.2,4.1,2,Senior,On-site,Brian Nelson,19,Involuntary,Performance
+EMP13390,Priya Davis,Sales,Sales Development Rep,TX,8/15/2026,,Active,0.04,0.08,,4.2,0,Entry,Hybrid,Thomas Campbell,16,,
+EMP02230,Camila Rodriguez,Marketing,Growth Marketing Manager,CA,3/28/2014,8/11/2026,Departed,12.37,2.82,3.1,2.7,3,Senior,On-site,Diego Lee,14,Retirement,Retirement
+EMP04360,Diego Garcia,Sales,Sales Executive,TX,10/3/2016,,Active,9.91,0.08,3.9,3.4,6,Senior,Remote,Nancy Williams,13,,
+EMP06241,Camila Lewis,Customer Success,CSM,GA,11/4/2021,8/10/2026,Departed,4.76,3.34,3.2,1.9,0,Mid,Hybrid,Linda Davis,2,Involuntary,Performance
+EMP12702,Raj Lopez,Customer Success,CSM,NY,5/14/2026,8/26/2026,Departed,0.28,0.32,,2.5,0,Mid,Hybrid,Elizabeth Hall,4,Voluntary,Better opportunity
+EMP13322,Ana Kim,Sales,Sales Development Rep,IL,8/1/2026,,Active,0.08,0.08,,3.9,0,Entry,Remote,Elizabeth Harris,6,,
+EMP04445,Michael Carter,Engineering,Junior Engineer,IL,4/20/2022,8/3/2026,Departed,4.29,2.39,3.2,3.1,1,Entry,Hybrid,Ana Ramirez,19,Involuntary,Performance
+EMP13355,Michael Flores,Sales,Sales Development Rep,GA,8/6/2026,,Active,0.07,0.08,,3.1,0,Entry,hybrid,Carol Jackson,14,,
+EMP13382,James Singh,Marketing,Marketing Coordinator,OH,8/27/2026,,Active,0.01,0.08,,3.7,0,Entry,Remote,Joseph Thompson,16,,
+EMP13339,Carlos Williams,Sales,Sales Development Rep,WA,8/29/2026,,Active,0.01,0.08,,2.6,0,Entry,Hybrid,Mark Thompson,8,,
+EMP03584,Sofia Baker,Operations,Process Analyst,NY,11/11/2014,8/26/2026,Departed,11.79,11.8,3.5,3.5,0,Senior,Hybrid,Wei Jones,3,Retirement,Retirement
+EMP07124,Mary Lewis,Sales,Sales Development Rep,WA,1/26/2023,8/5/2026,Departed,3.52,2.48,4.2,4.0,1,Entry,On-site,Joseph Kim,7,Voluntary,Better opportunity
+EMP11588,Sofia Hernandez,Engineering,Engineering Manager,IL,7/29/2013,8/7/2026,Departed,13.02,4.57,2.7,3.3,2,Executive,On-site,Amanda Davis,18,Voluntary,Relocation
+EMP13284,Daniel Singh,Finance,Accountant,TX,8/9/2026,,Active,0.06,0.08,,4.3,0,Entry,On-site,Kevin Ramirez,8,,
+EMP13292,Kevin Perez,Marketing,Content Strategist,NY,8/1/2026,,Active,0.08,0.08,,3.7,0,Mid,On-site,Richard Nelson,7,,
+EMP13317,Raj Wilson,Operations,Process Analyst,NY,8/12/2026,,Active,0.05,0.08,,4.5,0,Senior,Remote,Karen Kim,11,,
+EMP13448,Wei Jones,Operations,Operations Coordinator,CO,8/29/2026,,Active,0.01,0.08,,2.1,0,Entry,Hybrid,Sarah Green,7,,
+EMP13402,Raj Martinez,Sales,Account Executive,NJ,8/24/2026,,Active,0.02,0.08,,4.3,0,Mid,Hybrid,Susan Sanchez,17,,
+EMP03242,Camila Davis,Customer Success,Customer Success Manager,GA,1/6/2019,8/13/2026,Departed,7.6,2.38,3.5,2.7,4,Senior,Remote,Betty Ramirez,11,Voluntary,Lack of growth
+EMP01547,Kevin Brown,Operations,Supply Chain Analyst,CA,6/23/2014,8/22/2026,Departed,12.16,3.68,2.6,4.3,4,Mid,Hybrid,Yuki Hill,7,Retirement,Retirement
+EMP13426,Kenji Khan,Sales,Sales Executive,NY,8/30/2026,,Active,0.0,0.08,,3.9,0,Senior,Hybrid,Emily Anderson,20,,
+EMP09412,Ashley Miller,Engineering,Junior Engineer,AZ,5/1/2023,8/30/2026,Departed,3.33,3.23,3.0,2.8,0,Entry,Hybrid,Patricia Hill,12,Voluntary,Work-life balance
+EMP13480,Ana White,HR,HR Manager,VA,8/13/2026,,Active,0.05,0.08,,2.0,0,Executive,Remote,Nancy Mitchell,16,,
+EMP13441,Matthew King,Engineering,DevOps Engineer,CA,8/23/2026,,Active,0.02,0.08,,3.4,0,Mid,On-site,Steven Ali,15,,
+EMP13429,Mary Chen,Sales,Sales Executive,IL,8/6/2026,,Active,0.07,0.08,,4.6,0,Senior,Remote,Donna Wright,19,,
+EMP01401,Joseph Adams,Operations,Process Analyst,NY,3/3/2014,8/26/2026,Departed,12.48,4.37,3.2,3.8,3,Senior,Remote,Susan Taylor,19,Involuntary,Restructuring
+EMP13444,Emily Patel,Sales,Sales Development Rep,WI,8/20/2026,,Active,0.03,0.08,,3.8,0,Entry,Remote,Yuki Rivera,12,,
+EMP13135,Camila Moore,Finance,Accountant,TN,7/13/2026,8/19/2026,Departed,0.1,0.13,,3.0,0,Entry,On-site,David Miller,8,Voluntary,Company culture
+EMP13445,Daniel Williams,Finance,Accountant,CA,8/28/2026,,Active,0.01,0.08,,4.1,0,Entry,Remote,Brian Jackson,4,,
+EMP12293,Priya Davis,Sales,Account Executive,MO,2/3/2026,8/13/2026,Departed,0.52,0.52,,3.6,0,Mid,On-site,Barbara Hill,1,Voluntary,Career change
+EMP13362,Robert Patel,Customer Success,CSM,CA,8/1/2026,,Active,0.08,0.08,,3.7,0,Mid,On-site,Sarah Campbell,20,,
+EMP06439,Wei Wilson,Operations,Operations Coordinator,IL,5/22/2023,8/2/2026,Departed,3.2,2.1,3.5,3.3,1,Entry,Hybrid,Barbara Martin,10,Involuntary,Performance
+EMP13433,Luis Williams,Customer Success,Customer Success Manager,NY,8/11/2026,,Active,0.05,0.08,,4.1,0,Senior,Hybrid,Elizabeth Smith,18,,
+EMP13410,Ana Khan,Marketing,Content Strategist,CA,8/15/2026,,Active,0.04,0.08,,4.0,0,Mid,On-site,Robert Johnson,13,,
+EMP06991,Thomas Young,Sales,Sales Executive,MA,12/23/2016,8/12/2026,Departed,9.63,3.42,2.7,4.3,2,Senior,On-site,Diego Allen,6,Involuntary,Policy violation
+EMP01749,Donna Garcia,Engineering,Engineering Manager,MA,3/9/2016,8/29/2026,Departed,10.47,3.63,3.8,3.9,3,Executive,On-site,Paul Patel,3,Retirement,Retirement
+EMP13422,Patricia Walker,Sales,Account Executive,AZ,8/26/2026,,Active,0.01,0.08,,4.5,0,Mid,Hybrid,Melissa Thomas,18,,
+EMP01096,Donna Campbell,Engineering,Senior Engineer,TX,8/6/2020,8/19/2026,Departed,6.03,6.04,5.0,2.8,0,Senior,Hybrid,Emily Allen,7,Voluntary,Work-life balance
+EMP10407,Jennifer Allen,Customer Success,Support Specialist,PA,1/25/2018,8/13/2026,Departed,8.55,4.81,2.3,3.8,1,Entry,Remote,Susan Sanchez,17,Voluntary,Better opportunity
+EMP13360,Kevin Flores,Finance,Financial Analyst,WA,8/19/2026,,Active,0.03,0.08,,3.8,0,Mid,Remote,Paul Gonzalez,9,,
+EMP13398,Matthew Harris,Sales,Sales Development Rep,TX,8/7/2026,,Active,0.07,0.08,,3.4,0,Entry,On-site,Nancy Williams,13,,
+EMP13316,Diego Johnson,Engineering,DevOps Engineer,CA,8/2/2026,,Active,0.08,0.08,,3.3,0,Mid,On-site,Ana Allen,15,,
+EMP04136,Kevin Brown,Sales,Sales Executive,TX,10/1/2018,,Active,7.92,0.08,3.8,1.7,1,Senior,Remote ,Matthew Lewis,6,,
+EMP13327,Nancy Rodriguez,Customer Success,CSM,CA,8/28/2026,,Active,0.01,0.08,,5.0,0,Mid,Remote,Sarah Campbell,20,,
+EMP04639,Kevin Rivera,Sales,Sales Executive,NY,11/19/2018,8/5/2026,Departed,7.71,2.78,2.7,2.7,1,Senior,Remote,John Garcia,10,Involuntary,Restructuring
+EMP13329,Sofia Williams,Sales,Sales Development Rep,PA,8/7/2026,,Active,0.07,0.08,,2.7,0,Entry,Remote,Lisa Wright,18,,
+EMP01316,Ashley Taylor,Engineering,DevOps Engineer,TX,9/24/2023,8/22/2026,Departed,2.91,1.65,3.5,2.2,1,Mid,On-site,Priya Sanchez,13,Voluntary,Company culture
+EMP13363,Sarah Lewis,Finance,Financial Analyst,WA,8/17/2026,,Active,0.04,0.08,,3.6,0,Mid,Hybrid,Paul Gonzalez,9,,
+EMP08207,Jessica Martin,Customer Success,Support Specialist,PA,10/28/2018,8/8/2026,Departed,7.78,7.79,2.1,1.7,0,Entry,On-site,Luis Johnson,18,Voluntary,Low pay
+EMP02235,Michelle Smith,Engineering,DevOps Engineer,CO,10/28/2023,,Active,2.84,0.08,3.8,2.6,2,Mid,Remote,Priya King,10,,
+EMP10142,Mary Gonzalez,Engineering,Senior Engineer,MA,12/3/2012,8/22/2026,Departed,13.72,3.22,3.9,3.3,5,Senior,On-site,Joshua Kim,19,Voluntary,Lack of growth
+EMP02432,Robert Martin,Sales,Sales Development Rep,PA,6/2/2021,8/23/2026,Departed,5.22,3.66,3.4,1.6,1,Entry,Hybrid,Jennifer Rivera,13,Voluntary,Low pay
+EMP11168,Fatima Taylor,Sales,Account Executive,CA,10/25/2024,8/12/2026,Departed,1.8,1.1,3.6,1.9,1,Mid,On-site,James Martin,16,Voluntary,Company culture
+EMP13361,Matthew Rodriguez,Engineering,Junior Engineer,IL,8/10/2026,,Active,0.06,0.08,,4.4,0,Entry,Remote,Ana Ramirez,19,,
+EMP13394,Joshua Green,Marketing,Marketing Manager,MD,8/3/2026,,Active,0.08,0.08,,4.0,0,Executive,Hybrid,Ashley Nelson,7,,
+EMP03664,Donna Baker,Sales,Account Executive,NY,6/7/2024,8/27/2026,Departed,2.22,2.23,2.9,1.8,0,Mid,On-site,Sofia Thomas,3,Voluntary,Relocation
+EMP13388,Sofia Lee,Finance,Financial Analyst,MA,8/2/2026,,Active,0.08,0.08,,4.6,0,Mid,On-site,Ashley Chen,1,,
+EMP13151,Amanda Young,Operations,Operations Coordinator,NY,7/6/2026,8/10/2026,Departed,0.1,0.11,,3.5,0,Entry,Remote,Kenji Young,16,Voluntary,Low pay
+EMP13425,Mary Taylor,Sales,Sales Development Rep,TX,8/9/2026,,Active,0.06,0.08,,3.8,0,Entry,Hybrid,Thomas Smith,9,,
+EMP13440,Joshua Patel,Sales,Sales Development Rep,PA,8/5/2026,,Active,0.07,0.08,,3.0,0,Entry,On-site,Jessica Carter,3,,
+EMP11990,Camila Robinson,Engineering,Junior Engineer,TX,5/31/2024,8/6/2026,Departed,2.18,2.19,3.1,3.8,0,Entry,Hybrid,Ana Adams,13,Voluntary,Work-life balance
+EMP13450,Mary Clark,Marketing,Marketing Coordinator,OH,8/12/2026,,Active,0.05,0.08,,3.2,0,Entry,On-site,Jennifer Moore,7,,
+EMP13456,Emily Garcia,HR,HR Coordinator,IL,8/4/2026,,Active,0.07,0.08,,3.7,0,Entry,On-site,Robert Kim,10,,
+EMP03707,Richard Davis,Sales,Sales Development Rep,TX,12/17/2024,8/12/2026,Departed,1.65,1.62,3.3,3.2,0,Entry,On-site,Karen Flores,14,Voluntary,Better opportunity
+EMP13375,Daniel Harris,Customer Success,Support Specialist,CO,8/27/2026,,Active,0.01,0.08,,3.0,0,Entry,On-site,Yuki Martin,4,,
+EMP13288,Ashley Johnson,Finance,Financial Analyst,AZ,8/16/2026,,Active,0.04,0.08,,3.2,0,Mid,On-site,Camila Johnson,5,,
+EMP10418,Steven Rivera,Marketing,Growth Marketing Manager,TX,9/6/2019,8/26/2026,Departed,6.97,3.06,3.8,3.9,1,Senior,Remote,Charles Martinez,19,Voluntary,Career change
+EMP09367,Sofia Flores,Sales,Sales Development Rep,MA,7/15/2021,8/9/2026,Departed,5.07,3.02,3.4,3.4,1,Entry,Remote ,Andrew Martin,16,Involuntary,Restructuring
+EMP07052,Elizabeth Rodriguez,Sales,Sales Executive,WA,10/23/2020,,Active,5.85,0.08,3.9,3.7,4,Senior,Hybrid,Kenji Hernandez,8,,
+EMP07287,Anthony Brown,Finance,Controller,AZ,1/4/2019,8/29/2026,Departed,7.65,3.61,4.2,2.5,2,Senior,Hybrid,Daniel Young,7,Voluntary,Lack of growth
+EMP13373,Wei Kim,Operations,Operations Coordinator,FL,8/20/2026,,Active,0.03,0.08,,3.6,0,Entry,Hybrid,Jessica Miller,8,,
+EMP05057,William Mitchell,Customer Success,Support Manager,NY,2/17/2019,,Active,7.53,0.08,3.7,2.9,2,Executive,On-site,Richard Kim,9,,
+EMP13392,John Brown,Customer Success,Support Specialist,CA,8/30/2026,,Active,0.0,0.08,,3.3,0,Entry,On-site,Priya Clark,18,,
+EMP13290,Sarah Rodriguez,Customer Success,Support Specialist,CO,8/2/2026,,Active,0.08,0.08,,3.0,0,Entry,Remote,Kevin Rivera,12,,
+EMP13451,Sarah Rodriguez,Sales,Sales Development Rep,CO,8/4/2026,,Active,0.07,0.08,,4.4,0,Entry,Remote,Lisa Roberts,16,,
+EMP07821,Carol Harris,Operations,Operations Manager,CA,7/26/2020,,Active,6.1,0.08,3.8,4.0,4,Executive,On-site,Ashley Ali,12,,
+EMP13465,Camila Khan,Finance,Controller,PA,8/7/2026,,Active,0.07,0.08,,3.7,0,Senior,On-site,William Khan,9,,
+EMP11945,Lisa Anderson,Finance,Finance Manager,TX,12/1/2021,8/15/2026,Departed,4.7,2.7,3.8,3.5,1,Executive,On-site,Kevin Ramirez,8,Involuntary,Performance
+EMP13462,Carlos Brown,Sales,Sales Development Rep,NY,8/23/2026,,Active,0.02,0.08,,2.9,0,Entry,On-site,Mark Scott,19,,
+EMP01747,Jessica Nelson,Operations,Operations Coordinator,WA,5/25/2015,8/20/2026,Departed,11.24,5.84,4.0,2.5,1,Entry,On-site,Fatima Roberts,4,Retirement,Retirement
+EMP04382,Sarah Torres,Sales,Sales Development Rep,IL,2/13/2025,8/22/2026,Departed,1.52,0.93,3.8,4.3,1,Entry,Hybrid,Donna Wright,19,Voluntary,Management issues
+EMP00018,Kevin Smith,Operations,Supply Chain Analyst,TX,8/12/2018,8/25/2026,Departed,8.04,5.27,3.0,2.9,1,Mid,Hybrid,Kevin Rodriguez,9,Voluntary,Relocation
+EMP13341,Sarah Jones,Marketing,Marketing Coordinator,VA,8/2/2026,,Active,0.08,0.08,,4.1,0,Entry,Hybrid,Lisa Hill,4,,
+EMP02188,Linda White,Customer Success,CSM,MA,3/22/2020,8/18/2026,Departed,6.41,2.27,3.2,2.6,2,Mid,On-site,Diego Miller,8,Voluntary,Work-life balance
+EMP13476,Amanda Johnson,Finance,Accountant,TN,8/20/2026,,Active,0.03,0.08,,4.5,0,Entry,Hybrid,Lisa Anderson,9,,
+EMP13024,John Nguyen,Customer Success,Support Specialist,TX,6/10/2026,8/28/2026,Departed,0.22,0.24,,2.8,0,Entry,On-site,Joshua Allen,18,Voluntary,Better opportunity
+EMP13358,Luis Thompson,Sales,Sales Development Rep,NC,8/30/2026,,Active,0.0,0.08,,5.0,0,Entry,On-site,Sofia Rodriguez,4,,
+EMP10418,Steven Rivera,Marketing,Growth Marketing Manager,TX,9/6/2019,8/26/2026,Departed,6.97,3.06,3.8,3.9,1,Senior,Remote,Charles Martinez,19,Voluntary,Career change
+EMP04777,Kevin Robinson,Operations,Supply Chain Analyst,NJ,8/14/2023,,Active,3.05,0.08,4.6,2.8,3,Mid,On-site,Yuki Wilson,20,,
+EMP13353,Michael Chen,Marketing,Marketing Coordinator,NC,8/3/2026,,Active,0.08,0.08,,3.1,0,Entry,Hybrid,Melissa Singh,15,,
+EMP13370,Kenji Hill,Sales,Account Executive,TX,8/26/2026,,Active,0.01,0.08,,3.8,0,Mid,Remote,Joseph Young,12,,
+EMP13431,Mary Thompson,Sales,Sales Development Rep,WA,8/7/2026,,Active,0.07,0.08,,3.8,0,Entry,On-site,Joshua Martin,15,,
+EMP06606,Karen Hall,Sales,Sales Development Rep,FL,3/11/2021,8/16/2026,Departed,5.43,5.44,1.7,3.3,0,Entry,Remote,Barbara Smith,11,Voluntary,Lack of growth
+EMP08656,Kenji Flores,Operations,Process Analyst,IL,7/28/2016,8/1/2026,Departed,10.01,4.75,3.4,1.8,2,Senior,Remote,Andrew Lee,18,Voluntary,Lack of growth
+EMP13449,Priya Rodriguez,Sales,Sales Development Rep,GA,8/5/2026,,Active,0.07,0.08,,3.2,0,Entry,Hybrid,Matthew Anderson,20,,
+EMP13334,Ashley Wilson,HR,HR Coordinator,CA,8/12/2026,,Active,0.05,0.08,,4.2,0,Entry,Remote,Karen Davis,8,,
+EMP08956,Nancy Torres,Sales,Account Executive,NY,6/18/2021,,Active,5.2,0.08,4.8,3.8,4,Mid,On-site,Charles Miller,18,,
+EMP13414,Raj Davis,Customer Success,Support Specialist,MO,8/11/2026,,Active,0.05,0.08,,4.9,0,Entry,On-site,Michael Chen,9,,
+EMP06328,Raj Lewis,Customer Success,CSM,MA,5/20/2023,,Active,3.28,0.08,4.6,2.5,1,Mid,Remote,Carol Anderson,7,,
+EMP10341,Linda King,Customer Success,CSM,MD,5/13/2019,8/1/2026,Departed,7.22,2.38,5.0,3.1,4,Mid,Hybrid,Sofia Davis,17,Voluntary,Better opportunity
+EMP07790,Jennifer Rodriguez,Operations,Supply Chain Analyst,CA,1/23/2023,,Active,3.6,0.08,3.6,4.1,2,Mid,Hybrid,Emily Gonzalez,8,,
+EMP01908,Omar Patel,Customer Success,CSM,NJ,5/23/2020,8/29/2026,Departed,6.27,3.01,2.7,2.0,2,Mid,Hybrid,Robert Wright,10,Voluntary,Management issues
+EMP04577,Patricia Adams,Customer Success,CSM,MO,8/10/2017,8/28/2026,Departed,9.05,2.53,2.8,2.8,3,Mid,Hybrid,Charles Rodriguez,6,Involuntary,Policy violation
+EMP12456,Yuki Rodriguez,Engineering,Junior Engineer,IL,3/4/2026,8/15/2026,Departed,0.45,0.46,,4.2,0,Entry,On-site,Charles Jackson,7,Voluntary,Management issues
+EMP13369,Joshua Smith,Sales,Sales Development Rep,TX,8/15/2026,,Active,0.04,0.08,,3.1,0,Entry,Remote,Karen Flores,14,,
+EMP13452,Matthew Hill,Sales,Sales Development Rep,MD,8/26/2026,,Active,0.01,0.08,,2.7,0,Entry,Hybrid,Melissa Martinez,18,,
+EMP09971,Linda King,Sales,Sales Development Rep,NY,2/28/2025,8/17/2026,Departed,1.46,1.14,3.9,2.6,0,Entry,Hybrid,Barbara Roberts,12,Involuntary,Performance
+EMP02295,Luis Martinez,Sales,Sales Executive,GA,3/23/2018,,Active,8.44,0.08,3.6,2.0,1,Senior,Hybrid,Andrew Ramirez,6,,
+EMP13285,Fatima Perez,Finance,Financial Analyst,NJ,8/19/2026,,Active,0.03,0.08,,3.7,0,Mid,Remote,Nancy Rivera,6,,
+EMP12280,Sofia Perez,Customer Success,CSM,MA,2/15/2026,8/7/2026,Departed,0.47,0.5,,2.2,0,Mid,On-site,Sofia Moore,12,Involuntary,Restructuring
+EMP13301,Ana Smith,Sales,Sales Development Rep,TX,8/7/2026,,Active,0.07,0.08,,2.8,0,Entry,Hybrid,Andrew Perez,16,,
+EMP13459,Jennifer Lewis,Engineering,Junior Engineer,NJ,8/1/2026,,Active,0.08,0.08,,2.9,0,Entry,On-site,Susan Hernandez,18,,
+EMP13351,Sofia Taylor,Finance,Accountant,NY,8/6/2026,,Active,0.07,0.08,,3.1,0,Entry,Remote,Linda Harris,14,,
+EMP03491,Andrew Patel,Customer Success,Support Manager,CO,1/6/2015,8/14/2026,Departed,11.6,7.44,4.4,1.6,0,Executive,On-site,Michelle Wright,6,Voluntary,Management issues
+EMP13466,Matthew Miller,Finance,Financial Analyst,CA,8/13/2026,,Active,0.05,0.08,,3.8,0,Mid,Remote,Thomas Miller,4,,
+EMP13383,Fatima Lee,Customer Success,CSM,AZ,8/18/2026,,Active,0.04,0.08,,3.1,0,Mid,Hybrid,Omar Brown,10,,
+EMP13332,Omar Lewis,Marketing,Marketing Coordinator,CA,8/16/2026,,Active,0.04,0.08,,4.1,0,Entry,Hybrid,Thomas Ali,8,,
+EMP13417,Carlos Nguyen,Customer Success,CSM,CA,8/15/2026,,Active,0.04,0.08,,4.5,0,Mid,On-site,Jennifer Davis,17,,
+EMP13313,Robert Lee,Engineering,Junior Engineer,FL,8/20/2026,,Active,0.03,0.08,,2.8,0,Entry,On-site,Sarah Green,7,,
+EMP13482,Ashley Lee,Operations,Operations Coordinator,TN,8/17/2026,,Active,0.04,0.08,,4.5,0,Entry,Hybrid,Joseph Scott,9,,
+EMP01631,Robert Rivera,Customer Success,Support Manager,FL,10/12/2013,8/8/2026,Departed,12.82,0.6,3.6,3.5,7,Executive,Remote,Camila Patel,18,Retirement,Retirement
+EMP00854,Mary Lee,Customer Success,Customer Success Manager,OH,1/20/2021,8/24/2026,Departed,5.59,4.57,3.9,3.2,0,Senior,Hybrid,Robert Baker,7,Voluntary,Low pay
+EMP09007,Barbara Davis,Operations,Process Analyst,GA,5/5/2016,8/26/2026,Departed,10.31,10.32,3.1,3.7,0,Senior,Remote,Nancy Williams,13,Retirement,Retirement
+EMP02066,Daniel Flores,Customer Success,CSM,NC,6/11/2021,8/31/2026,Departed,5.22,5.23,2.1,2.1,0,Mid,On-site,Mark Wright,11,Voluntary,Relocation
+EMP00296,Camila Walker,Sales,Account Executive,NY,7/13/2021,,Active,5.13,0.08,3.6,5.0,2,Mid,On-site,Kevin Thompson,11,,
+EMP11881,Yuki Chen,Customer Success,Customer Success Manager,WA,11/29/2017,8/12/2026,Departed,8.7,4.21,4.1,2.6,2,Senior,Remote,Richard Moore,5,Voluntary,Lack of growth
+EMP13383,Fatima Lee,Customer Success,CSM,AZ,8/18/2026,,Active,0.04,0.08,,3.1,0,Mid,Hybrid,Omar Brown,10,,
+EMP02131,Fatima Sanchez,Engineering,DevOps Engineer,NY,5/24/2023,8/22/2026,Departed,3.25,2.23,3.4,3.7,1,Mid,Hybrid,Robert Wright,10,Involuntary,Performance
+EMP13296,Mei Davis,marketing,Marketing Coordinator,WI,8/24/2026,,Active,0.02,0.08,,3.2,0,Entry,Hybrid,Donna Thompson,12,,
+EMP12252,John Wilson,HR,Recruiter,NY,2/8/2026,8/30/2026,Departed,0.56,0.57,,1.8,0,Mid,Remote,Donna Clark,3,Voluntary,Management issues
+EMP13278,Emily Jones,HR,Recruiter,TX,8/5/2026,,Active,0.07,0.08,,4.2,0,Mid,On-site,Carlos Wright,8,,
+EMP13286,Patricia Thompson,Marketing,Marketing Coordinator,MD,8/10/2026,,Active,0.06,0.08,,3.3,0,Entry,On-site,Ashley Nelson,7,,
+EMP01583,Andrew Thompson,Operations,Operations Coordinator,WA,6/1/2025,8/4/2026,Departed,1.17,1.18,3.8,2.3,0,Entry,Remote,Carol Davis,8,Voluntary,Better opportunity
+EMP13343,Kevin Hill,Engineering,DevOps Engineer,MA,8/24/2026,,Active,0.02,0.08,,4.6,0,Mid,Hybrid,Diego Jackson,9,,
+EMP13323,Mary Moore,Sales,Sales Development Rep,TX,8/19/2026,,Active,0.03,0.08,,3.2,0,Entry,Hybrid,Lisa Johnson,20,,
+EMP13439,Michael Lewis,Engineering,Junior Engineer,CO,8/1/2026,,Active,0.08,0.08,,3.3,0,Entry,On-site,Michelle Sanchez,2,,
+EMP01505,Michael Thomas,Engineering,DevOps Engineer,TX,2/25/2025,,Active,1.51,0.08,5.0,3.5,1,Mid,Hybrid,Mary Nelson,15,,
+EMP13287,Matthew Chen,Sales,Sales Development Rep,NJ,8/4/2026,,Active,0.07,0.08,,4.4,0,Entry,Remote,Carol Martinez,8,,
+EMP13464,Diego Thompson,Engineering,DevOps Engineer,CO,8/26/2026,,Active,0.01,0.08,,3.2,0,Mid,Hybrid,Elizabeth Khan,17,,
+EMP13457,Mei Nguyen,Engineering,Junior Engineer,VA,8/23/2026,,Active,0.02,0.08,,4.0,0,Entry,Hybrid,Joseph Jackson,12,,
+EMP13432,John Perez,Engineering,Junior Engineer,AZ,8/9/2026,,Active,0.06,0.08,,3.9,0,Entry,Remote,Patricia Hill,12,,
+EMP13289,Michael Jones,Customer Success,CSM,TX,8/22/2026,,Active,0.02,0.08,,4.1,0,Mid,Hybrid,Elizabeth Allen,6,,
+EMP06341,Omar Hernandez,Sales,Sales Executive,IL,3/23/2024,,Active,2.44,0.08,3.9,3.1,2,Senior,Hybrid,Daniel Baker,5,,
+EMP13298,Ashley Garcia,Marketing,Marketing Coordinator,NY,8/2/2026,,Active,0.08,0.08,,3.9,0,Entry,Hybrid,Emily Campbell,7,,
+EMP08696,Barbara Carter,Finance,Controller,CA,6/17/2016,8/27/2026,Departed,10.19,4.12,3.2,3.2,1,Senior,On-site,Brian Jackson,4,Retirement,Retirement
+EMP13331,Elizabeth King,Finance,Financial Analyst,TX,8/5/2026,,Active,0.07,0.08,,4.5,0,Mid,Remote,Anthony Jackson,9,,
+EMP02561,Sofia Taylor,Marketing,Content Strategist,CO,2/25/2021,,Active,5.51,0.08,4.5,5.0,4,Mid,Hybrid,Patricia Davis,19,,
+EMP13359,Kenji Lee,HR,People Operations Manager,MA,8/31/2026,,Active,0.0,0.08,,4.3,0,Senior,On-site,Emily King,6,,
+EMP13323,Mary Moore,Sales,Sales Development Rep,TX,8/19/2026,,Active,0.03,0.08,,3.2,0,Entry,Hybrid,Lisa Johnson,20,,
+EMP07037,Karen Hernandez,Marketing,Marketing Coordinator,MD,6/17/2025,8/10/2026,Departed,1.15,0.96,,3.2,0,Entry,Hybrid,Ashley Nelson,7,Voluntary,Low pay
+EMP02790,David Hall,Finance,Financial Analyst,OH,9/8/2018,8/28/2026,Departed,7.97,1.93,3.6,3.1,4,Mid,Remote,Amanda Campbell,1,Voluntary,Management issues
+EMP13393,David Lewis,Engineering,Junior Engineer,CO,8/22/2026,,Active,0.02,0.08,,4.3,0,Entry,On-site,Donna Hill,6,,
+EMP13376,Michael Singh,Sales,Sales Development Rep,NY,8/3/2026,,Active,0.08,0.08,,3.3,0,Entry,Remote,Emily Anderson,20,,
+EMP13437,Linda Green,Operations,Operations Coordinator,NC,8/28/2026,,Active,0.01,0.08,,3.2,0,Entry,Remote,Barbara Nguyen,12,,
+EMP05975,Ana Taylor,Finance,Finance Manager,CA,1/11/2018,,Active,8.64,0.08,3.6,4.0,4,Executive,On-site,Paul Roberts,10,,
+EMP09245,Elizabeth Scott,Finance,Finance Manager,IL,10/22/2017,,Active,8.86,0.08,3.9,4.3,4,Executive,Remote,Steven Davis,20,,
+EMP12304,Sarah Anderson,HR,HR Coordinator,FL,2/23/2026,8/14/2026,Departed,0.47,0.52,,2.1,0,Entry,On-site,Elizabeth Hernandez,16,Voluntary,Company culture
+EMP04525,Fatima Hill,Sales,Sales Manager,OH,4/5/2012,7/2/2011,Departed,14.34,2.36,4.7,4.3,4,Executive,Hybrid,William Thompson,16,Retirement,Retirement
+EMP00363,Michael Williams,Engineering,DevOps Engineer,WA,4/19/2025,8/18/2026,Departed,1.33,1.33,,2.2,0,Mid,Hybrid,Ana Lewis,6,Voluntary,Relocation
+EMP01550,Camila Mitchell,hr,HR Manager,NC,1/8/2014,8/2/2026,Departed,12.56,0.17,3.8,3.6,4,Executive,On-site,Matthew Singh,2,Retirement,Retirement
+EMP13345,Lisa Clark,Operations,Supply Chain Analyst,NC,8/4/2026,,Active,0.07,0.08,,3.5,0,Mid,Hybrid,Robert Martinez,10,,
+EMP09086,Matthew Lopez,Operations,Operations Coordinator,TX,3/29/2021,8/3/2026,Departed,5.35,1.88,4.2,3.4,2,Entry,On-site,Kenji Hernandez,8,Voluntary,Better opportunity
+EMP13407,Ashley Hill,Engineering,Junior Engineer,OH,8/10/2026,,Active,0.06,0.08,,3.3,0,Entry,Hybrid,John Thompson,19,,
+EMP09285,Priya Flores,Sales,Sales Executive,GA,10/19/2020,8/2/2026,Departed,5.79,3.74,3.5,3.9,1,Senior,Hybrid,Omar Wright,3,Voluntary,Work-life balance
+EMP13116,Matthew Lewis,Customer Success,Support Specialist,FL,7/16/2026,8/25/2026,Departed,0.11,0.15,,3.1,0,Entry,On-site,Raj Hall,2,Voluntary,Career change
+EMP13396,Kenji Young,Customer Success,Support Specialist,CO,8/28/2026,,Active,0.01,0.08,,4.0,0,Entry,Hybrid,Kevin Rivera,12,,
+EMP13335,Jennifer Khan,Customer Success,Support Specialist,FL,8/3/2026,,Active,0.08,0.08,,4.1,0,Entry,Hybrid,Barbara Khan,2,,
+EMP04637,Mei Thompson,Operations,Supply Chain Analyst,NJ,4/4/2017,8/2/2026,Departed,9.33,8.78,3.9,1.6,0,Mid,On-site,Mark Hernandez,10,Voluntary,Low pay
+EMP03082,Patricia Nelson,Engineering,Junior Engineer,NC,2/12/2025,8/19/2026,Departed,1.51,1.22,4.1,2.9,1,Entry,Remote,Joseph Jones,3,Voluntary,Better opportunity
+EMP13435,Kenji Martinez,Customer Success,Customer Success Manager,GA,8/23/2026,,Active,0.02,0.08,,3.8,0,Senior,On-site,Jessica Rodriguez,8,,
+EMP13342,Amanda Taylor,Engineering,DevOps Engineer,MA,8/20/2026,,Active,0.03,0.08,,3.6,0,Mid,hybrid,Susan Perez,12,,
+EMP13357,Diego Walker,Finance,Accountant,TX,8/15/2026,,Active,0.04,0.08,,3.8,0,Entry,hybrid,James Chen,8,,
+EMP12356,John Lewis,Marketing,Content Strategist,TX,2/14/2026,8/23/2026,Departed,0.52,0.55,,2.7,0,Mid,Hybrid,Charles Martinez,19,Voluntary,Relocation
+EMP08894,Emily Thomas,Customer Success,CSM,GA,9/23/2020,8/29/2026,Departed,5.93,3.4,4.3,3.1,1,Mid,Hybrid,Omar Lopez,4,Voluntary,Career change
+EMP03613,Patricia King,Sales,Sales Executive,AZ,1/7/2018,8/3/2026,Departed,8.57,3.42,2.8,2.1,2,Senior,Hybrid,Melissa Thomas,18,Voluntary,Company culture
+EMP13406,Robert Garcia,SALES,Sales Development Rep,OH,8/12/2026,,Active,0.05,0.08,,4.5,0,Entry,On-site,William Thompson,16,,
+EMP13455,Luis Green,Sales,Sales Executive,NY,8/14/2026,,Active,0.05,0.08,,3.1,0,Senior,On-site,Amanda Chen,20,,
+EMP13460,Linda Clark,Operations,Operations Coordinator,WA,8/16/2026,,Active,0.04,0.08,,4.3,0,Entry,Remote ,Sarah Lee,9,,
+EMP08201,Jessica Clark,Sales,Sales Executive,MA,7/2/2018,,Active,8.16,0.08,4.1,3.5,2,Senior,On-site,Camila Perez,5,,
+EMP12982,Carlos Clark,Sales,Sales Development Rep,PA,6/5/2026,8/10/2026,Departed,0.18,0.19,,3.7,0,Entry,Hybrid,Daniel Sanchez,20,Voluntary,Relocation
+EMP06117,Elizabeth Scott,Sales,Sales Manager,OH,10/7/2013,8/29/2026,Departed,12.89,0.16,3.9,4.2,5,Executive,Remote,Andrew Green,7,Retirement,Retirement
+EMP07330,Mary Taylor,Engineering,Junior Engineer,CA,12/3/2021,8/6/2026,Departed,4.67,3.18,3.6,3.3,1,Entry,On-site,Ana Allen,15,Voluntary,Low pay
+EMP11496,Wei Lopez,Sales,Sales Executive,CA,5/18/2014,8/27/2026,Departed,12.28,2.68,4.0,3.3,4,Senior,On-site,Amanda Nelson,4,Voluntary,Better opportunity
+EMP07627,Brian King,Marketing,Growth Marketing Manager,TN,4/4/2018,,Active,8.41,0.08,4.4,2.5,3,Senior,Remote,Andrew Jones,7,,
+EMP06702,Carlos Sanchez,Operations,Process Analyst,AZ,7/1/2021,8/14/2026,Departed,5.12,2.98,1.8,3.5,1,Senior,Remote,Emily Green,18,Involuntary,Restructuring
+EMP04136,Kevin Brown,Sales,Sales Executive,TX,10/1/2018,,Active,7.92,0.08,3.8,1.7,1,Senior,Remote ,Matthew Lewis,6,,
+EMP01825,Ana Wright,Customer Success,CSM,CA,7/4/2023,8/28/2026,Departed,3.15,3.15,3.6,1.9,0,Mid,Hybrid,Lisa Brown,17,Voluntary,Career change
+EMP13379,Lisa Wilson,Marketing,Marketing Coordinator,CA,8/30/2026,,Active,0.0,0.08,,3.0,0,Entry,On-site,Robert Johnson,13,,
+EMP00551,Elizabeth Roberts,Customer Success,CSM,NY,10/8/2024,8/30/2026,Departed,1.89,1.9,1.6,3.6,0,Mid,Hybrid,Elizabeth Baker,10,Involuntary,Performance
+EMP09939,Mei Flores,Sales,Sales Development Rep,TN,10/14/2024,8/25/2026,Departed,1.86,1.8,4.8,2.4,0,Entry,Hybrid,Elizabeth Hill,5,Voluntary,Low pay
+EMP00266,Jennifer Smith,Sales,Sales Manager,TX,3/4/2015,8/17/2026,Departed,11.46,3.5,3.3,2.6,2,Executive,Hybrid,Thomas Campbell,16,Voluntary,Low pay
+EMP01437,Linda Rodriguez,Customer Success,Support Specialist,NY,8/22/2023,8/12/2026,Departed,2.97,2.92,2.3,2.7,0,Entry,Hybrid,Elizabeth Campbell,5,Voluntary,Relocation
+EMP05985,Karen Ali,Sales,Sales Development Rep,AZ,2/4/2024,8/13/2026,Departed,2.52,2.49,3.1,2.8,0,Entry,On-site,Lisa Hall,20,Voluntary,Low pay
+EMP07256,Joseph Nelson,Engineering,DevOps Engineer,CA,3/23/2022,8/5/2026,Departed,4.37,2.7,3.5,3.0,1,Mid,Remote ,Steven Ali,15,Voluntary,Work-life balance
+EMP13412,Mei Thompson,Operations,Supply Chain Analyst,WA,8/16/2026,,Active,0.04,0.08,,4.4,0,Mid,Hybrid,Fatima Brown,9,,
+EMP13381,Patricia Smith,Customer Success,Support Specialist,NY,8/20/2026,,Active,0.03,0.08,,3.9,0,Entry,Remote,Melissa Rodriguez,19,,
+EMP13378,Linda Smith,Engineering,DevOps Engineer,TX,8/3/2026,,Active,0.08,0.08,,3.7,0,Mid,On-site,Ana Adams,13,,
+EMP06557,Ana Mitchell,Sales,Sales Executive,NY,4/28/2017,8/8/2026,Departed,9.28,2.42,3.6,3.5,2,Senior,Hybrid,Sofia Young,2,Voluntary,Relocation
+EMP13389,Omar Jones,Engineering,DevOps Engineer,OH,8/12/2026,,Active,0.05,0.08,,2.9,0,Mid,On-site,Yuki Hernandez,19,,
+EMP03421,Paul White,Customer Success,CSM,WA,3/19/2016,8/11/2026,Departed,10.4,3.99,2.2,2.9,1,Mid,Remote,Diego Gonzalez,17,Involuntary,Policy violation
+EMP13400,Mei Jones,Engineering,Junior Engineer,AZ,8/4/2026,,Active,0.07,0.08,,4.8,0,Entry,Remote,Elizabeth Gonzalez,5,,
+EMP13320,Kenji Lee,HR,Recruiter,CO,8/23/2026,,Active,0.02,0.08,,2.4,0,Mid,Hybrid,Matthew Thomas,20,,
+EMP12813,Carlos Taylor,Operations,Operations Coordinator,TX,5/9/2026,8/31/2026,Departed,0.31,0.33,,4.0,0,Entry,Hybrid,Robert Ramirez,2,Involuntary,Restructuring
+EMP13473,James King,Customer Success,Support Specialist,MI,8/20/2026,,Active,0.03,0.08,,3.7,0,Entry,Remote,Mark Perez,5,,
+EMP03450,Thomas Sanchez,Engineering,DevOps Engineer,CA,2/19/2022,8/9/2026,Departed,4.47,4.47,2.7,4.1,0,Mid,On-site,Emily Torres,16,Voluntary,Career change
+EMP06920,David Nelson,Marketing,Marketing Manager,OH,2/5/2021,,Active,5.57,0.08,3.9,2.9,2,Executive,Remote,Joseph Thompson,16,,
+EMP13297,Priya Garcia,Engineering,DevOps Engineer,OH,8/1/2026,,Active,0.08,0.08,,4.2,0,Mid,On-site,Michelle Clark,9,,
+EMP12368,Sofia Harris,SALES,Sales Development Rep,AZ,3/30/2026,8/11/2026,Departed,0.37,0.44,,2.8,0,Entry,On-site,Melissa Thomas,18,Voluntary,Management issues
+EMP05948,Fatima Carter,Finance,Controller,PA,6/11/2018,,Active,8.22,0.08,4.2,3.7,2,Senior,Remote,Jessica Nelson,20,,
+EMP13401,Mei Anderson,Sales,Account Executive,VA,8/31/2026,,Active,0.0,0.08,,3.5,0,Mid,Remote,Ashley Miller,2,,
+EMP11973,Brian Williams,Sales,Sales Executive,AZ,9/21/2015,8/6/2026,Departed,10.87,3.3,3.4,2.9,4,Senior,Remote,Lisa Hall,20,Retirement,Retirement
+EMP13367,Jennifer Khan,Operations,Process Analyst,CO,8/3/2026,,Active,0.08,0.08,,2.8,0,Senior,On-site,Camila Martin,1,,
+EMP13481,Kevin Perez,marketing,Marketing Coordinator,WA,8/15/2026,,Active,0.04,0.08,,4.4,0,Entry,On-site,Daniel Garcia,8,,
+EMP13467,Michael Lee,sales,Sales Development Rep,NY,8/18/2026,,Active,0.04,0.08,,4.0,0,Entry,Hybrid,Sofia Thomas,3,,
+EMP03098,Joseph Moore,Customer Success,Customer Success Manager,WA,1/23/2019,8/18/2026,Departed,7.57,2.03,4.5,1.2,2,Senior,Remote,Diego Gonzalez,17,Voluntary,Career change
+EMP00370,Ana Mitchell,Operations,Supply Chain Analyst,IL,12/29/2022,,Active,3.67,0.08,4.1,2.4,4,Mid,On-site,Camila Johnson,5,,
+EMP07401,Kevin Davis,Engineering,DevOps Engineer,PA,1/12/2022,,Active,4.63,0.08,3.8,3.6,1,Mid,Hybrid,Amanda Ramirez,15,,
+EMP13478,Joshua Khan,Customer Success,Support Specialist,NC,8/16/2026,,Active,0.04,0.08,,4.4,0,Entry,On-site,Sarah Lewis,14,,
+EMP08228,Thomas Smith,Engineering,Engineering Manager,PA,11/1/2014,,Active,11.83,0.08,3.9,2.8,7,Executive,Hybrid,Mark Nelson,4,,
+EMP13306,James Hill,Operations,Operations Coordinator,PA,8/14/2026,,Active,0.05,0.08,,4.1,0,Entry,On-site,Diego Wright,11,,
+EMP11749,Richard Wilson,Finance,Accountant,CA,3/17/2021,8/10/2026,Departed,5.4,2.97,2.3,3.6,1,Entry,On-site,Jessica Rodriguez,8,Involuntary,Performance
+EMP10055,Mei Flores,Customer Success,Support Specialist,MA,6/21/2025,8/13/2026,Departed,1.14,1.01,,3.0,0,Entry,On-site,James Nguyen,15,Voluntary,Low pay
+EMP13302,Joshua Thompson,Sales,Account Executive,WA,8/25/2026,,Active,0.02,0.08,,3.6,0,Mid,Remote,Steven Nelson,5,,
+EMP13312,Emily Singh,Finance,Accountant,PA,8/16/2026,,Active,0.04,0.08,,3.5,0,Entry,On-site,William Khan,9,,
+EMP13299,John Chen,HR,HR Coordinator,FL,8/3/2026,,Active,0.08,0.08,,3.1,0,Entry,Remote,Michelle Moore,7,,
+EMP01120,Donna Williams,Customer Success,Support Specialist,OH,6/16/2021,8/7/2026,Departed,5.14,2.05,4.3,2.4,3,Entry,On-site,Mark Carter,15,Voluntary,Management issues
+EMP07752,Brian White,Sales,Sales Executive,WA,3/20/2023,,Active,3.45,0.08,4.7,3.2,1,Senior,Hybrid,Mark Thompson,8,,
+EMP13310,Diego Rodriguez,Finance,Financial Analyst,FL,8/25/2026,,Active,0.02,0.08,,5.0,0,Mid,On-site,Fatima Taylor,5,,
+EMP13468,Wei Miller,Sales,Sales Executive,PA,8/10/2026,,Active,0.06,0.08,,3.6,0,Senior,Remote,Fatima Young,19,,
+EMP11835,Omar Robinson,HR,Recruiter,NY,1/6/2021,,Active,5.65,0.08,3.6,4.2,1,Mid,Hybrid,Carol Johnson,7,,
+EMP13408,Linda White,Sales,Sales Development Rep,NY,8/17/2026,,Active,0.04,0.08,,3.7,0,Entry,Remote,Priya Rodriguez,6,,
+EMP13391,Sarah Flores,Sales,Sales Development Rep,FL,8/7/2026,,Active,0.07,0.08,,4.9,0,Entry,Hybrid,Barbara Smith,11,,
+EMP13293,Nancy Lopez,Customer Success,Support Specialist,CA,8/23/2026,,Active,0.02,0.08,,4.2,0,Entry,Hybrid,Steven Sanchez,15,,
+EMP13374,Emily Nguyen,marketing,Marketing Coordinator,CA,8/16/2026,,Active,0.04,0.08,,2.5,0,Entry,Hybrid,Amanda Perez,11,,
+EMP06609,Daniel Anderson,Engineering,Junior Engineer,MI,2/9/2020,8/9/2026,Departed,6.5,2.93,3.4,4.0,2,Entry,On-site,Raj Chen,13,Involuntary,Restructuring
+EMP13403,Yuki Kim,HR,HR Coordinator,MI,8/4/2026,,Active,0.07,0.08,,4.2,0,Entry,Remote,Paul Martin,3,,
+EMP00080,Daniel Allen,Sales,Sales Executive,TX,3/13/2015,8/23/2026,Departed,11.45,3.82,4.2,2.4,2,Senior,On-site,Nancy Williams,13,Voluntary,Management issues
+EMP13309,John Miller,Sales,Account Executive,FL,8/12/2026,,Active,0.05,0.08,,2.8,0,Mid,On-site,Karen Perez,16,,
+EMP06990,Carlos Martin,Customer Success,Support Manager,WI,5/5/2013,8/26/2026,Departed,13.31,2.96,3.7,2.7,4,Executive,On-site,Sofia Lopez,20,Retirement,Retirement
+EMP07745,Priya Carter,Marketing,Marketing Coordinator,MO,3/22/2024,8/19/2026,Departed,2.41,2.42,2.0,3.3,0,Entry,On-site,Matthew Miller,5,Involuntary,Restructuring
+EMP13454,Emily Flores,Finance,Financial Analyst,TX,8/22/2026,,Active,0.02,0.08,,3.9,0,Mid,Hybrid,Kevin Ramirez,8,,
+EMP00770,Susan Taylor,HR,Recruiter,NJ,4/24/2023,,Active,3.35,0.08,4.5,3.8,1,Mid,Hybrid,Brian Nelson,19,,
+EMP12382,Mei Walker,Sales,Account Executive,MA,3/16/2026,8/1/2026,Departed,0.38,0.42,,3.1,0,Mid,Remote,Jessica Hall,2,Voluntary,Relocation
+EMP13281,Joshua Moore,Engineering ,Junior Engineer,IL,8/13/2026,,Active,0.05,0.08,,4.8,0,Entry,On-site,Karen Hernandez,11,,
+EMP00702,Kevin Johnson,Sales,Sales Executive,GA,7/14/2017,8/21/2026,Departed,9.1,3.11,1.9,1.6,3,Senior,Hybrid,Steven Hill,18,Voluntary,Company culture
+EMP08998,James Anderson,Marketing,Content Strategist,TX,8/15/2023,,Active,3.04,0.08,5.0,3.5,1,Mid,Hybrid,Michael Rodriguez,8,,
+EMP13436,Raj Williams,Engineering,Junior Engineer,TX,8/27/2026,,Active,0.01,0.08,,3.5,0,Entry,Hybrid,Barbara Davis,10,,
+EMP09275,Michelle Martin,Customer Success,Customer Success Manager,MA,12/30/2024,8/9/2026,Departed,1.61,1.61,3.3,2.6,0,Senior,On-site,Fatima Harris,8,Voluntary,Relocation
+EMP11121,Lisa Wilson,Operations,Supply Chain Analyst,GA,7/27/2023,,Active,3.1,0.08,4.0,3.6,1,Mid,On-site,Nancy Lewis,11,,
+EMP13294,Jennifer Kim,Engineering,DevOps Engineer,CA,8/18/2026,,Active,0.04,0.08,,3.9,0,Mid,Hybrid,Patricia Walker,17,,
+EMP05179,Sarah Kim,Sales,Sales Executive,AZ,9/10/2021,8/24/2026,Departed,4.95,3.41,2.8,2.2,1,Senior,Hybrid,David Mitchell,6,Involuntary,Performance
+EMP13397,Omar Taylor,Sales ,Sales Development Rep,IL,8/5/2026,,Active,0.07,0.08,,4.6,0,Entry,On-site,Mary Baker,3,,
+EMP10630,Fatima Singh,Finance,Financial Analyst,AZ,12/10/2024,8/2/2026,Departed,1.64,1.38,4.3,3.6,0,Mid,On-site,Daniel Young,7,Voluntary,Relocation
+EMP13386,John Garcia,Operations,Operations Coordinator,IL,8/12/2026,,Active,0.05,0.08,,4.2,0,Entry,On-site,Camila Johnson,5,,
+EMP01261,Jennifer Jones,Customer Success,Support Manager,WA,9/8/2019,8/26/2026,Departed,6.97,3.73,3.4,1.0,1,Executive,On-site,Jessica Hill,4,Voluntary,Company culture
+EMP01787,Mary Anderson,HR,People Operations Manager,MI,7/4/2020,8/7/2026,Departed,6.09,2.31,3.7,4.0,3,Senior,Remote,Paul Martin,3,Voluntary,Better opportunity

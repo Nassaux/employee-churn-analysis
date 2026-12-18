@@ -1,0 +1,14 @@
+batch,month,rows_received,duplicates_removed,labels_fixed,rows_quarantined,rows_loaded,new_employees,departures,status,issues
+2025-baseline,2025-12,15000,3000,0,12,11988,11988,2293,loaded,"initial load, cleaned in the notebook"
+2026-01,2026-01,390,13,18,1,376,178,149,loaded,1 × departure before hire
+2026-02,2026-02,378,14,17,0,364,180,146,loaded,
+2026-03,2026-03,10229,299,482,2,9928,172,140,loaded,2 × departure before hire
+2026-04,2026-04,378,31,15,1,346,164,134,loaded,1 × departure before hire
+2026-05,2026-05,383,11,18,0,372,180,148,loaded,
+2026-06,2026-06,10356,305,489,1,10050,199,174,loaded,1 × departure before hire
+2026-07,2026-07,459,13,21,0,446,204,186,loaded,
+2026-08,2026-08,431,0,0,0,0,0,0,rejected,missing columns: Department
+2026-08_resend,2026-08,431,11,20,3,417,206,167,loaded,3 × departure before hire
+2026-09,2026-09,10236,136,496,2,10098,166,153,loaded,2 × departure before hire
+2026-10,2026-10,607,13,26,0,594,296,249,loaded,
+2026-11,2026-11,522,17,25,0,505,245,225,loaded,

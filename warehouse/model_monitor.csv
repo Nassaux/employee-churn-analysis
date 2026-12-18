@@ -1,0 +1,4 @@
+quarter,employees_scored,voluntary_exits,roc_auc,top20_capture,trained_on_rows
+2026-Q1,9551,281,0.731,0.505,11280
+2026-Q2,9644,305,0.719,0.459,20831
+2026-Q3,9752,369,0.719,0.474,30475

@@ -1,0 +1,2 @@
+Employee_ID,Name,Department,Job_Title,State,Hire_Date,Departure_Date,Status,Tenure_Years,Years_in_Current_Role,Performance_Rating,Job_Satisfaction_Score,Number_of_Promotions,Salary_Band,Remote_Status,Manager_Name,Manager_Tenure_Years,Exit_Type,Reason_for_Departure,rejection_reason
+EMP03124,Fatima Martinez,Engineering,DevOps Engineer,NC,11/20/2022,4/24/2022,Departed,3.43,3.37,3.0,3.8,0,Mid,On-site,Sarah Smith,20,Voluntary,Management issues,departure before hire
